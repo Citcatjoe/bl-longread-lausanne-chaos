@@ -1,0 +1,27 @@
+{
+  "title": "Coke, mendicité, habitants excédés. Plongée dans le chaos des rues lausannoises",
+  "titlesocial": "Coke, mendicité, habitants excédés. Plongée dans le chaos des rues lausannoises",
+  "description": "À quatre mois des élections, la Municipalité a fini par sécuriser le quartier maudit de la Riponne. Mais les problèmes n’ont pas disparu du centre-ville. Blick s’est immergé dans les rues de la capitale vaudoise.",
+  "authors": {
+    "photos": "Julie de Tribolet",
+    "videos": null,
+    "writer": {
+      "fname": "Camille",
+      "lname": "Krafft",
+      "title": "Journaliste Blick",
+      "filetype": "png",
+      "url": "https://www.blick.ch/fr/auteurs/alessia-barbezat-journaliste-blick-id19642404.html"
+    },
+    "dev": "César Greppin"
+  },
+  "imgSocial": "social.jpg",
+  "headertheme": "neg",
+  "blickWhite": true,
+  "blickBlack": false,
+  "headerBoxed": false,
+  "pubDate": "2020-07-23T11:00:00+00:00",
+  "partner": {
+    "logo": "img/empty.png",
+    "link": "https://www.blick.ch/"
+  }
+}

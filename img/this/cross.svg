@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Calque_1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 15.3 15.23">
+  <!-- Generator: Adobe Illustrator 29.8.3, SVG Export Plug-In . SVG Version: 2.1.1 Build 3)  -->
+  <defs>
+    <style>
+      .st0 {
+        fill: #fff;
+      }
+    </style>
+  </defs>
+  <g id="Groupe_4">
+    <g id="Groupe_2">
+      <path id="Rectangle_10" class="st0" d="M8.69,8.69h0c-.59.59-1.55.59-2.15,0L1.07,3.22c-.59-.59-.59-1.55,0-2.15h0c.59-.59,1.55-.59,2.15,0l5.47,5.47c.59.59.59,1.55,0,2.15Z"/>
+      <path id="Rectangle_11" class="st0" d="M8.69,6.54h0c.59.59.59,1.55,0,2.15l-5.47,5.47c-.59.59-1.55.59-2.15,0h0c-.59-.59-.59-1.55,0-2.15l5.47-5.47c.59-.59,1.55-.59,2.15,0Z"/>
+    </g>
+    <g id="Groupe_3">
+      <path id="Rectangle_10-2" class="st0" d="M6.61,6.54h0c.59-.59,1.55-.59,2.15,0l5.47,5.47c.59.59.59,1.55,0,2.15h0c-.59.59-1.55.59-2.15,0l-5.47-5.47c-.59-.59-.59-1.55,0-2.15Z"/>
+      <path id="Rectangle_11-2" class="st0" d="M6.61,8.69h0c-.59-.59-.59-1.55,0-2.15L12.07,1.07c.59-.59,1.55-.59,2.15,0h0c.59.59.59,1.55,0,2.15l-5.47,5.47c-.59.59-1.55.59-2.15,0Z"/>
+    </g>
+  </g>
+</svg>

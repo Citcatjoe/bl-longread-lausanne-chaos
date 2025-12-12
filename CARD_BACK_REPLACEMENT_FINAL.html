@@ -1,0 +1,36 @@
+<!-- Remplacer les lignes 123-130 de index.html.twig par ce code -->
+<!-- Trouver <div class="back bg-yellow-200"> et remplacer tout jusqu'à </div> (fermeture de .back) -->
+
+<div class="back bg-yellow-200">
+	<div class="card-slider relative h-full overflow-hidden">
+		<div class="slides-container">
+			<div class="slide active px-8 py-12">
+				<p class="italic text-left text-sm md:text-base">
+					«Moi, j'ai commencé la drogue dure avec l'héroïne, comme beaucoup de gens à l'époque, quand j'avais plus ou moins la vingtaine. C'était un peu la mode. Je suis serveur de profession: à certains moments de ma vie, j'ai travaillé en consommant en parallèle. À d'autres, j'ai réussi à arrêter de consommer tout court.»
+				</p>
+			</div>
+			<div class="slide px-8 py-12">
+				<p class="italic text-left text-sm md:text-base">
+					«J'ai des enfants. Je suis italien d'origine, sicilien pour être précis. Vous savez, c'est marrant: lorsque je retourne en Sicile, en général, j'vais pour plusieurs semaines. Et, là-bas, j'arrive à ne pas consommer du tout, je vous promets! C'est peut-être le changement de cadre, et la famille, qui aident…»
+				</p>
+			</div>
+			<div class="slide px-8 py-12">
+				<p class="italic text-left text-sm md:text-base">
+					«Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.»
+				</p>
+			</div>
+		</div>
+		
+		<!-- Pagination -->
+		<div class="pagination absolute bottom-8 left-0 right-0 flex items-center justify-center gap-4">
+			<button class="prev-btn rounded-full bg-black hover:bg-gray-600 p-3 transition-colors disabled:opacity-30 disabled:cursor-not-allowed">
+				<img src="img/this/arrow.svg" alt="Précédent" class="w-4 h-4 rotate-180">
+			</button>
+			<span class="page-indicator text-sm font-semibold">1/3</span>
+			<button class="next-btn rounded-full bg-black hover:bg-gray-600 p-3 transition-colors disabled:opacity-30 disabled:cursor-not-allowed">
+				<img src="img/this/arrow.svg" alt="Suivant" class="w-4 h-4">
+			</button>
+		</div>
+	</div>
+	<button class="card-close absolute -top-3 -right-3 rounded-full text-lg  text-yellow-200 bg-black hover:bg-gray-600 px-6 py-6"><img src="img/this/cross.svg" alt="" class="absolute top-1/2 left-1/2 -translate-x-1/2  -translate-y-1/2"></button>
+</div>

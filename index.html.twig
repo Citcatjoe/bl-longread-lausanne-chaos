@@ -1,0 +1,1399 @@
+{# Looking fot these files in given path #}
+{% use '_metas-and-scripts.html.twig' %}
+{% use '_header-and-share.html.twig' %}
+{% use '_html-elements.html.twig' %}
+
+<!DOCTYPE html>
+
+<html lang="fr" class="h-full relative">
+    <head>
+    {{ block("consent") }}
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link href="https://cdn.jsdelivr.net/gh/StephanWagner/jBox@v1.3.3/dist/jBox.all.min.css" rel="stylesheet" />
+
+    <link rel="stylesheet" href="css/normalize.css" />
+    <link rel="stylesheet" href="css/main.css" />
+
+    {{ block("head_brand") }}
+</head>
+
+<body class="bg-white h-full">
+    <div class="wrapper bg-slate-100">
+        <!-- {{ block('loading_overlay') }} -->
+        {{ block("gtm") }}
+
+        {{ block("header") }}
+        {{ block("menu_overlay") }}
+
+        <div class="hero container max-w-screen-2xl md:flex flex-row relative overflow-hidden">
+            <!-- Video Background -->
+            <div class="video-wrapper absolute inset-0 w-full h-full">
+                <!-- <video data-src="https://player.vimeo.com/progressive_redirect/playback/1061985911/rendition/1080p/file.mp4?loc=external&signature=85da8ca73e2c63136e77a21dd636f1a16c168ce54ffa3022f4c7076f294c4f65&user_id=196343104" class="w-full h-full object-cover video-js" autoplay muted loop playsinline poster="img/this/webp/poster-marche.webp">
+                    <source type="video/mp4"/>
+                </video> -->
+                <!-- Fallback for browsers that don't support video -->
+                <div class="video-placeholder absolute inset-0 w-full h-full bg-cover bg-bottom" style="background-image: url('img/this/open.jpg')">
+                </div>
+                <!--<div class="absolute inset-0 w-full h-full grid grid-cols-3 gap-5">
+                    <div class="header-panel bg-amber-100 h-full bg-cover bg-center" style="background-image: url('img/this/webp/header-left.webp')"></div>
+                    <div class="header-panel bg-amber-200 h-full bg-cover bg-center" style="background-image: url('img/this/webp/header-centre.webp')"></div>
+                    <div class="header-panel bg-amber-300 h-full bg-cover bg-center" style="background-image: url('img/this/webp/header-right.webp')"></div>
+                </div>-->
+            </div>
+
+            <!-- Hero Content -->
+            <h1 class=" absolute text-black top-16 md:top-28 left-4 right-4 text-center p-2 md:p-4 md:left-0 md:right-auto md:text-left md:pt-5">
+                <span class="block text-base md:text-2xl  mb-1 md:mb-3">Coke, mendicité, habitants excédés</span>
+                
+                Plongée dans le chaos<br>des rues lausannoises
+            </h1>
+        </div>
+
+        <div class="container max-w-screen-2xl px-4 relative bg-white">
+            <script async src="//www.instagram.com/embed.js"></script>
+
+
+            <div class="container max-w-2xl">
+                <div class="chapeau container py-8 max-w-2xl">
+                    <h2 class="text-xl md:text-2xl mt-2 md:mt-12">
+                        A quatre mois des élections, la Municipalité a fini par sécuriser le quartier maudit de la Riponne. Mais les problèmes n’ont pas disparu du centre-ville. Blick s’est immergé dans les rues, à la rencontre d’habitants, de consommateurs de drogues, de sans-abris et de professionnels du terrain. Enquête.  
+                    </h2>
+                </div>
+
+
+
+
+                <div class="container flex py-4 max-w-2xl border-y">
+                    <div class="author w-36 md:w-52 md:mr-4">		<span class="flex items-center">
+                        <img src="https://storytelling.blick.ch/fr/__is_embed_somewhere/img/camille-krafft.jpg" alt="Portrait de Camille Krafft, journaliste Blick" class="hidden md:block rounded-full w-12 mr-2.5">
+                        <div class="align-text-bottom text-xs">
+                            <span class="inline-block font-extrabold"><a href="https://www.blick.ch/fr/auteurs/camille-krafft-journaliste-blick-id20560911.html" target="_blank" class="underline">Camille Krafft</a></span>
+                            <span class="inline-block">Journaliste Blick</span>
+                        </div>
+                    </span>	</div>
+                    <div class="author w-36 md:w-52">		<span class="flex items-center">
+                        <img src="https://storytelling.blick.ch/fr/__is_embed_somewhere/img/julie-de-tribolet.jpg" alt="Portraot de Julie de Tribolet" class=" hidden md:block rounded-full w-12 mr-2.5">
+                        <div class="align-text-bottom text-xs">
+                            <span class="inline-block font-extrabold">Julie de Tribolet</span>
+                            <span class="inline-block">Photographe / L'illustré</span>
+                        </div>
+                    </span>	</div>
+                </div>
+
+
+               
+
+
+
+
+
+
+           <div class="container mt-8 max-w-2xl relative">
+
+				<p class="lettrine text-lg font-light mb-6">
+					J’ai mal à Lausanne. A ses dealers, à ses consommateurs de drogue, à ses mendiants, à ses SDF, à celles et ceux qui sont souvent un peu de tout ça à la fois. Exilée à la campagne depuis quinze ans, je continue à travailler dans cette ville où j’ai grandi. Mais depuis quelques années, je n’y vais presque plus pour le plaisir. Trop lourd, trop fatigant de dire «non» tout le temps, trop honteux de détourner le regard. Au lieu d’alimenter ma compassion, cette misère lancinante me déshumanise. Combien sommes-nous dans ce cas? Et comment font les habitants du centre de Lausanne qui n’ont pas le choix?
+				</p>		
+				
+			
+
+				<p class="text-lg font-light mb-6">
+					Le 20 novembre dernier, à quatre mois des élections communales, la Municipalité a posé un couvercle sur la Riponne, épicentre des problèmes. La police patrouille désormais H24 autour de l’Espace de consommation sécurisé. A terme, le local <a class="underline decoration-2 font-semibold" href="https://www.blick.ch/fr/suisse/romande/lausanne-des-reflexions-sur-le-local-dinjection-de-la-riponne-en-cours-selon-le-syndic-gregoire-junod-id21381558.html" target="_blank">devrait être déplacé sur un autre site encore inconnu</a>.  
+				</p>
+			</div>
+
+
+
+            <p class="text-lg font-light mb-16 md:mb-20">
+                Mais la Riponne n’est que la partie émergée de l’iceberg, et des uniformes seuls ne suffiront jamais à juguler les maux d’une époque. Avec ma collègue photographe Julie de Tribolet, nous avons plongé dans les immeubles et les rues du centre-ville, pour tenter de comprendre ce qui gronde sous le couvercle. Nous avons rencontré des habitants, des consommateurs, des travailleurs de terrain, un représentant du syndicat de la police. Dans ce chaos, nous avons trouvé de la colère, du désarroi, du désespoir. Mais aussi de la compassion et des pistes de solutions. 
+            </p>
+        </div>
+
+
+
+        <!-- ch1 vid -->
+        <div class="-mx-4 md:flex flex-row relative overflow-hidden aspect-square md:aspect-video">
+            <!-- Video Wrapper -->
+            <div class="video-wrapper absolute inset-0 h-full">
+                <!-- Video Background -->
+                <!--<video data-src="https://player.vimeo.com/progressive_redirect/playback/1061985297/rendition/1080p/file.mp4?loc=external&signature=edcaa2f8b4a92e44d94a3c3c7a01c2001a02e6f5e26fe6cb3d08be0be2e9a2ed&user_id=196343104"
+                    class="w-full h-full object-cover video-js"
+                    autoplay muted loop playsinline
+                    poster="img/this/webp/poster-dezoom.webp">
+                    <source type="video/mp4"/>
+                </video>-->
+                <!-- Placeholder (image de fond affichée avant le chargement de la vidéo) -->
+                <div class="video-placeholder absolute inset-0 w-full h-full bg-cover bg-center"
+                    style="background-image: url('img/this/open2.jpg')">
+                </div>
+            </div>
+        </div>
+
+        <!-- ch1 txt -->
+        <div class="container mt-8 max-w-2xl relative">
+            <div class="text-center -mt-20 bg-white text-2xl md:text-5xl font-extrabold md:-mx-6 px-6 py-4 md:py-8  mb-4 md:mb-6">
+                <span>Riponne-Tunnel: Le champ après la bataille</span>
+            </div>
+
+            <p class="lettrine text-lg font-light mb-6">
+                Deux fois en une semaine, on lui a volé un sac. Voilà ce que c’est que d’être à la rue. Aucun endroit pour laisser ses affaires, et des «petits margoulins» en profitent pour vous détrousser. «Aujourd’hui, je préfère dormir au froid sur mes deux oreilles plutôt qu’au chaud sur un œil», explique Corrado.
+            </p>
+
+           <!-- SIMPLE LARGE -->
+            <figure class="pt-4 pb-6 -mx-0 lg:-mx-32 xl:-mx-64">
+                <div class="container">
+                    <div class="w-full">
+                        <img src="img/this/chaos_corrado.jpg" alt="Au mur, de l'humour et de la prévention sur fond acidulé">
+                        <figcaption class="py-2 text-xs">
+                            Originaire de Haute-Savoie, Corrado est sans abri et il fréquente l’Espace de Consommation Sécurisé de la Riponne. Il a travaillé en Suisse dans une entreprise de transport.
+                        </figcaption>
+                    </div>
+                </div>
+            </figure>
+
+
+
+
+            <div class="container max-w-2xl relative">
+
+                <p class="text-lg font-light mb-6 md:w-3/5">
+                    Devant l’Espace de Consommation Sécurisé de la Riponne (ECS) à Lausanne, il fait partie des plus volubiles en cet après-midi de novembre. Ses clopes arrimées sous son bonnet, Corrado propose de tenir la lampe que la photographe utilise pour mettre en valeur ses sujets.Il lâche, goguenard: «Y’avait plus de sous pour acheter un trépied?».
+                </p>
+
+                <figure class="mx-auto lg:absolute top-1/2 lg:-translate-y-1/2 -right-40 xl:-right-60 mb-6">
+                    <div class="card mx-auto">
+                        <div class="front">
+                            <div class="card-bg absolute top-0 right-0 bottom-0 left-0 overflow-hidden">
+                                <video class="w-full h-full object-cover" autoplay muted loop playsinline poster="img/this/webp/poster-corrado.webp">
+                                    <source src="https://www.prod.storytelling.blick.ch/fr/__is_embed_somewhere/video/corrado_350_x_500.mp4" type="video/mp4">
+                                </video>
+                            </div>
+                            <div class="gradient absolute top-0 right-0 bottom-0 left-0 z-10"></div>
+                            <div class="card-frame absolute top-3 right-3 bottom-3 left-3 border-4 border-white z-10"></div>
+                            <div class="card-labels absolute z-10 bottom-28 w-full">
+                                <span class="italic font-semibold block text-xl md:text-2xl leading-none text-white antialiased font-sans px-4 mb-2">«On nous montre du doigt parce qu’on est à la rue. Mais tout le monde consomme»</span>
+                                <span class="card-label1 block text-lg leading-none text-white antialiased font-light">– Corrado</span>
+                            </div>
+                            <button class="absolute bottom-7 mx-auto rounded-full text-lg  bg-purple-200 px-6 py-3 z-10"><span class="block float-left mr-2">Son témoignage</span><img src="img/this/arrow.svg" alt="" class="mt-1.5"></button>
+                        </div>
+                        <div class="back bg-purple-200 p-8">
+                            <div class="card-slider relative w-full h-full overflow-visible">
+                                <div class="slides-container">
+                                    <div class="slide active flex items-center justify-center">
+                                        <p class="italic text-center text-base">
+                                        Habitué des deux centres lausannois, qui ne peuvent pas être qualifiés de locaux «d’injection» puisque la cocaïne fumée y représente la majorité des consommations, Corrado ne se «considère pas comme un drogué», même s’il a tout testé depuis l’âge de quinze ans. «Avant, je tapais 10 grammes d’héro par jour, mais j’ai arrêté en prison.»
+                                        </p>
+                                    </div>
+                                    <div class="slide flex items-center justify-center">
+                                        <p class="italic text-center text-base">
+                                        Depuis, il consomme de la cocaïne, qu’il fume ou s’injecte.De la morphine, un des traitements de substitution à l’héroïne. De l’alcool, qui lui a fait perdre son permis de conduire, et donc son travail dans une entreprise de transport romande, après un accident.
+                                        </p>
+                                    </div>
+                                    <div class="slide flex items-center justify-center">
+                                        <p class="italic text-center text-base">
+                                      Mais le pire à Lausanne,selon lui, ce sont les médocs. Tramadol (analgésique), Benzos (anxiolytiques), Dormicum (somnifères).
+                                        </p>
+                                    </div>
+                                    <div class="slide flex items-center justify-center">
+                                        <p class="italic text-center text-base">
+                                        «Dans la rue, tout le monde en vend. Avec ça, tu pourrais buter quelqu’un que tu t’en souviendrais pas le lendemain. Mais contrairement à la coke, c’est légal. La justice nous pousse à nous cachetonner la gueule. On nous montre du doigt parce qu’on est à la rue. Mais les juges, les médecins, les petits, les grands, tout le monde consomme.Qui n’a jamais pris une exta ou fumé un joint? Mon père disait toujours: en Suisse, tout se fait et rien ne se voit.»
+                                        </p>
+                                    </div>
+                                </div>
+                                
+                                <!-- Pagination -->
+                                <div class="pagination absolute -bottom-4 left-0 right-0 flex items-center justify-center gap-4">
+                                    <button class="prev-btn rounded-full bg-black hover:bg-gray-600 p-3 transition-colors disabled:opacity-30 disabled:cursor-not-allowed">
+                                        <img src="img/this/arrow2.svg" alt="Précédent" class="w-4 h-4 rotate-180">
+                                    </button>
+                                    <span class="page-indicator text-sm font-semibold">1/3</span>
+                                    <button class="next-btn rounded-full bg-black hover:bg-gray-600 p-3 transition-colors disabled:opacity-30 disabled:cursor-not-allowed">
+                                        <img src="img/this/arrow2.svg" alt="Suivant" class="w-4 h-4">
+                                    </button>
+                                </div>
+                            </div>
+                            <button class="mx-auto card-close absolute -top-3 -right-3 rounded-full text-lg  text-yellow-200 bg-black hover:bg-gray-600 px-6 py-6"><img src="img/this/cross.svg" alt="" class="absolute w-4 h-4 top-1/2 left-1/2 -translate-x-1/2  -translate-y-1/2"></button>
+                        </div>
+                    </div>
+                </figure>
+
+                 <p class="text-lg font-light mb-6 md:w-3/5">
+                    Corrado, à qui la dèche colle aux basques comme ces chewing-gums qui finissent par s’incruster dans les trottoirs lausannois, ne sait pas où il dormira ce soir-là. Quelque part à la rue, dans un de ces recoins plus ou moins abrités dont la ville fourmille et qu’il faut garder secrets pour ne pas se faire déloger par la police ou voler la place. 
+                </p>
+
+                <p class="text-lg font-light mb-6 md:w-3/5">
+                    Parmi les utilisateurs des ECS de la Riponne et du Vallon, on compte une bonne moitié d’étrangers, selon les statistiques. Natif d’Annemasse, Corrado est issu d’une famille de «frontaliers». Il a passé sa jeunesse dans les boîtes de nuit genevoises, découvrant «toutes les drogues» dès l’âge de quinze ans. En Haute-Savoie, dit-il, il n’y a pas la même infrastructure pour les gens comme lui.
+                </p>
+              
+            </div>
+
+    
+
+
+
+   
+
+   
+
+    
+
+    <p class="text-lg font-light mb-6">
+        A partir de 2026, les deux locaux seront réservés aux résidents vaudois, <a href="https://www.blick.ch/fr/suisse/romande/local-dinjection-le-defi-des-sdf-non-vaudois-a-la-riponne-id21413457.html" target="_blank" class="underline font-semibold decoration-2">sauf exceptions, notamment pour des SDF déclarés</a>. La décision a été annoncée par la Municipalité de Lausanne le 11 novembre, au sommet de la crise autour de l’ECS de la Riponne. Les nuisances autour de cette structure suscitent <a href="https://www.blick.ch/fr/suisse/romande/drogue-a-lausanne-le-local-dinjection-excede-les-commercants-id21318913.html" target="_blank" class="underline font-semibold decoration-2">la colère et l’incompréhension de riverains et commerçants</a> depuis son ouverture, au printemps 2024.
+    </p>
+
+    <!-- DOUBLE -->
+    <figure class="-mx-0 lg:-mx-32 xl:-mx-64 pt-4 pb-6">
+        <div class="grid gap-4 md:grid-cols-2">
+            <div class="">
+                <img
+                src="img/this/webp/chaos_lsne_corrado_dsc_3103_2.webp"
+                alt="Les cahiers de sébastien, sous l'emprise de la drogue"
+                />
+                <!-- <figcaption class="py-2 text-xs">
+                Dans la partie laboratoire du bâtiment de Carrouge, Arnaud
+                Porta, diplômé en biologie de l'Université de Lausanne (UNIL),
+                aide un collaborateur à réaliser une huile de CBD.
+            </figcaption> -->
+        </div>
+        <div class="">
+            <img
+            src="img/this/webp/chaos_lsne_corrado_dsc_3028_2.webp"
+            alt="Les cahiers de sébastien, sous l'emprise de la drogue"
+            />
+            <!-- <figcaption class="py-2 text-xs">
+            Chaque geste et chaque mesure compte. Arnaud Porta connaît ses
+            outils et veille au grain.
+        </figcaption> -->
+    </div>
+</div>
+<figcaption class="py-2 text-xs">Un tiers des usagers des Espaces de Consommation Sécurisés lausannois n’ont pas de logement.Ils occupent l’espace public, notamment pour se shooter. Les horaires de l’ECS de la Riponne seront étendus pour tenter de remédier à ce problème.
+
+
+</figcaption>
+</figure>
+
+
+
+<div class="container max-w-2xl relative">
+
+    <p class="text-lg font-light mb-6 md:w-3/5">
+      Alors que ce type de dispositif <a href="https://www.prod.storytelling.blick.ch/fr/2024/j-ai-passe-la-nuit-avec-les-defonces-au-crack-de-lausanne/" target="_blank" class="underline font-semibold decoration-2">vise à limiter les risques pour les personnes dépendantes, tout en protégeant l’espace public</a>, la consommation en rue n’a pas cessé avec l’ouverture de l’antenne de la Riponne, loin s’en faut. Le 2 décembre au matin, nous avons photographié, avec l’accord des personnes, une scène de shoot en plein centre-ville, juste avant l’arrivée de la police.
+    </p>
+
+    <!-- LELLA -->
+    <figure class="mx-auto lg:absolute top-1/2 lg:-translate-y-1/2 -right-40 xl:-right-60 mb-6">
+        <div class="card mx-auto">
+            <div class="front">
+                <div class="card-bg absolute top-0 right-0 bottom-0 left-0 overflow-hidden">
+                    <video class="w-full h-full object-cover" autoplay muted loop playsinline poster="img/this/webp/poster-lella.png">
+                        <source src="https://www.prod.storytelling.blick.ch/fr/__is_embed_somewhere/video/lella_boucle_350_x_500.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="gradient absolute top-0 right-0 bottom-0 left-0 z-10"></div>
+                <div class="card-frame absolute top-3 right-3 bottom-3 left-3 border-4 border-white z-10"></div>
+                <!--<div class="card-labels absolute z-10 top-7 w-full">
+                    <span class="card-label1 block text-3xl md:text-4xl leading-none text-white antialiased font-semibold mb-1">Fabio, 55 ans</span>
+                    <span class="card-label2 block text-lg md:text-xl leading-none text-white antialiased font-sans text-light">Consomme depuis 30 ans</span>
+                </div>-->
+                <div class="card-labels absolute z-10 bottom-28 w-full">
+                    
+                    <span class="italic font-semibold block text-xl md:text-2xl leading-none text-white antialiased font-sans px-4 mb-2">«Dès qu’une femme tombe enceinte, les gens s’en vont»</span>
+                    <span class="card-label1 block text-lg leading-none text-white antialiased font-light">– Lella</span>
+                </div>
+                <button class="absolute bottom-7 mx-auto rounded-full text-lg  bg-purple-200 px-6 py-3 z-10"><span class="block float-left mr-2">Son témoignage</span><img src="img/this/arrow.svg" alt="" class="mt-1.5"></button>
+            </div>
+            <div class="back bg-purple-200 p-8">
+                <div class="card-slider relative w-full h-full overflow-visible">
+                    <div class="slides-container">
+
+                        <div class="slide active flex items-center justify-center">
+                            <p class="italic text-center text-base">
+                                Depuis les différents balcons de son appartement traversant, Lella Toth peut surveiller tout le quartier de Riponne-Tunnel, où elle gère la sécurité de l’immeuble de feu le restaurant Lausanne-Moudon pour le compte du propriétaire.
+                            </p>
+                        </div>
+                        <div class="slide  flex items-center justify-center">
+                            <p class="italic text-center text-base">
+                             Avant le renforcement de la présence policière, elle a filmé, photographié et posté sans discontinuer sur les réseaux sociaux les nuisances aux abords de l’Espace de Consommation Sécurisé: seringues, étrons, déchets, bagarres, personnes shootées sur la voie publique.
+
+                            </p>
+                        </div>
+                        <div class="slide flex items-center justify-center">
+                            <p class="italic text-center text-base">
+                            «Il y a dix ans, je décrivais un enfer parce qu’il n’y avait pas de local de consommation. Depuis, deux espaces ont été ouverts. Un des problèmes est que le matériel y est distribué comme des tics-tacs, c’est pourquoi on le retrouve à l’extérieur. 
+                            </p>
+                        </div>
+
+                        <div class="slide flex items-center justify-center">
+                            <p class="italic text-center text-base">
+                            Le second problème majeur est que les mesures promises par la Ville qui devaient accompagner l’ouverture de ces espaces de consommation, soit une interdiction de consommer hors de ces locaux, n’ont pas été mises en place et la consommation sur l’espace public s’est démultipliée.»
+
+                            </p>
+                        </div>
+
+                        
+                        <div class="slide flex items-center justify-center">
+                            <p class="italic text-center text-base">
+                            Régulièrement, elle fait des tournées avec des policiers pour leur montrer ce qui ne va pas dans le secteur. Elle connaît aussi personnellement certains consommateurs de drogue, qui ont grandi dans le même quartier qu’elle. «Eux aussi souffrent de la situation, ils se font agresser, voler, surtout les femmes et dénoncent une situation devenue intolérable».
+
+                            </p>
+                        </div>
+                        <div class="slide flex items-center justify-center">
+                            <p class="italic text-center text-base">
+                        Une fois, l’un de ses chihuahuas aurait même léché des excréments contenant de la drogue.»Il est resté une semaine sous perfusion chez le vétérinaire. Ça m’a coûté 800 francs.»
+                            </p>
+                        </div>
+                        <div class="slide flex items-center justify-center">
+                            <p class="italic text-center text-base">
+                        Sur l’impulsion notamment du municipal Pierre-Antoine Hildbrand, en charge de la sécurité, Lella Toth réfléchit à se présenter au Conseil communal avec le PLR: «Dieu sait si j’étais de gauche, mais la langue de bois, je n'en veux plus.
+
+                            </p>
+                        </div>
+                       <div class="slide flex items-center justify-center">
+                            <p class="italic text-center text-base">
+                        En tant que fille d’immigrés, je préfère m’affilier au PLR car je veux faire de la politique avec des personnes qui soutiennent l’économie et la sécurité. Ce n’est par exemple plus acceptable que des personnes âgées qui ont vécu toute leur vie à Lausanne n’osent plus venir dans cette ville.»
+
+                            </p>
+                        </div>
+
+                    </div>
+                    
+                    <!-- Pagination -->
+                    <div class="pagination absolute -bottom-4 left-0 right-0 flex items-center justify-center gap-4">
+                        <button class="prev-btn rounded-full bg-black hover:bg-gray-600 p-3 transition-colors disabled:opacity-30 disabled:cursor-not-allowed">
+                            <img src="img/this/arrow2.svg" alt="Précédent" class="w-4 h-4 rotate-180">
+                        </button>
+                        <span class="page-indicator text-sm font-semibold">1/3</span>
+                        <button class="next-btn rounded-full bg-black hover:bg-gray-600 p-3 transition-colors disabled:opacity-30 disabled:cursor-not-allowed">
+                            <img src="img/this/arrow2.svg" alt="Suivant" class="w-4 h-4">
+                        </button>
+                    </div>
+                </div>
+                <button class="mx-cercle  card-close absolute -top-3 -right-3 rounded-full text-lg  text-yellow-200 bg-black hover:bg-gray-600 px-6 py-6"><img src="img/this/cross.svg" alt="" class="absolute w-4 h-4 top-1/2 left-1/2 -translate-x-1/2  -translate-y-1/2"></button>
+            </div>
+        </div>
+    </figure>
+
+    <p class="text-lg font-light mb-8 md:w-3/5">
+       Comme une majorité des usagers des ECS, Corrado fume de la cocaïne, que l’on appelle aussi du crack lorsqu’elle est portée à ébullition avec du bicarbonate de sodium. Ces dernières années, à la faveur d’une reconfiguration du marché en Amérique du Sud, le prix de la coke a chuté, tandis que la substance inondait les rues des cités européennes. Alors que l’attention se concentre sur les consommateurs désocialisés, la grande majorité des amateurs de coke sont invisibles, car ils ont un logement, une famille, un emploi. 
+    </p>
+    
+</div>
+
+<p id="chart-title" class="text-normal font-semibold border-t-2 border-black pt-6">
+    Charge de cocaïne mesurée dans les eaux usées des villes suisses<br>
+    <span class="text-sm font-base opacity-50">Donnée: MonitorStup – Suivi et analyse du marché des stupéfiants dans le canton de Vaud - Unisanté, UNIL, Addiction Suisse</span>
+</p>
+<div id="chart" class="border-b-2 border-black mb-8"></div>
+
+
+
+<p class="text-lg font-light mb-6">
+    A Lausanne, on ne trouve pas de «cailloux» de crack prêts à l’usage, contrairement à d’autres villes. Les consommateurs «cuisinent» eux-même la coke avant de l’inhaler. Dans l’hypercentre, la boulette de 0,2 grammes se vend aujourd’hui à 10 francs, un dosage spécialement conçu pour les plus accros. 10 balles pour un flash fulgurant et intense, suivi d’une descente atrocement angoissante, et rebelote, souvent plusieurs fois par jour, jusqu’à l’épuisement.
+</p>
+
+<p class="text-lg font-light mb-6">
+    Soumises à ce régime, beaucoup de personnes dépendantes passent des journées entières sans manger, ni dormir. La cocaïne, vendue aujourd’hui très pure, fait des ravages sur leur organisme, particulièrement leurs dents et leur système cardio-vasculaire.
+</p>
+
+ <!-- SIMPLE LARGE -->
+<figure class="float-right pt-4 pb-6 -mx-0 lg:-mx-32 xl:-mx-64">
+    <div class="container">
+        <div class="w-full">
+            <img src="img/this/webp/noms.webp" alt="Au mur, de l'humour et de la prévention sur fond acidulé">
+            <figcaption class="py-2 text-xs">
+                Devant l’Espace de Consommation Sécurisé de la Riponne, il y a une liste de prénoms de personnes décédées à la suite d’overdoses.
+            </figcaption>
+        </div>
+    </div>
+</figure>
+
+<p class="text-lg font-light mb-6">
+   Dans son sillage, le poison a entraîné différentes plaies, allant d’une augmentation de l’agressivité en rue à une mendicité insistante, en passant par des vols et de la prostitution pour financer les doses. Il a aussi amené de nouveaux consommateurs venus de l’extérieur de Lausanne, déstabilisant un microcosme où personnes dépendantes, policiers et travailleurs de rue savaient «qui était qui et qui faisait quoi», résume un représentant du comité de l’Association des fonctionnaires de police de Lausanne. 
+</p>
+
+<p class="text-lg font-light mb-6">
+   «L’année passée, je me suis retrouvé deux fois face à un mec qui avait sorti un couteau. Ce type d’agression, avant, ça n’arrivait pas», raconte Francisco, croisé sur la place du Tunnel, où il est attablé avec deux autres hommes autour d’un joint et de bières. Nous sommes le 14 novembre, quelques jours avant le renforcement du dispositif policier qui a ramené du calme dans le secteur de la Riponne. «Ici on est bien parce qu’il n’y a pas d’enfants, explique Blaise. On n’aime pas déranger les gens.» Juste sous ses yeux, il y a pourtant une marelle dessinée sur le sol, qui fait partie du décor pensé pour cette place. 
+</p>
+
+<!-- DOUBLE -->
+<figure class="-mx-0 lg:-mx-32 xl:-mx-64 pt-4 pb-6">
+    <div class="flex gap-4 md:grid-cols-2">
+        <div class="w-[69.25%]">
+            <img src="img/this/webp/chaos_lsne_tunnel_consommateurs___dsc_9030_2.webp" alt="Les cahiers de sébastien, sous l'emprise de la drogue">
+            <!-- <figcaption class="py-2 text-xs">
+            Dans la partie laboratoire du bâtiment de Carrouge, Arnaud
+            Porta, diplômé en biologie de l'Université de Lausanne (UNIL),
+            aide un collaborateur à réaliser une huile de CBD.
+            </figcaption> -->
+        </div>
+        <div class="w-[30.75%]">
+            <img src="img/this/webp/chaos_lsne_tunnel_consommateurs___dsc_9147_2.webp" alt="Les cahiers de sébastien, sous l'emprise de la drogue">
+            <!-- <figcaption class="py-2 text-xs">
+            Chaque geste et chaque mesure compte. Arnaud Porta connaît ses
+            outils et veille au grain.
+            </figcaption> -->
+        </div>
+    </div>
+    <figcaption class="py-2 text-xs">Sur la place du Tunnel, juste avant le renforcement policier décidé par la Municipalité, nous avons rencontré José et Blaise. Le premier porte sur son bras la cicatrice d’une infection appelée gangrène gazeuse, qu’il a attrapée après une injection.</figcaption>
+</figure>
+
+<p class="text-lg font-light mb-6">
+    «Dès qu’une femme tombe enceinte, les gens s’en vont, témoigne Lella Toth, qui vit dans l’immeuble de feu le restaurant Lausanne-Moudon, dont une façade donne sur le Tunnel. Cela fait des années qu’on nous promet une amélioration, mais on reste un quartier poubelle.»
+</p>
+
+<div class="encart color bg-purple-100 rounded-2xl md:pl-48 px-4 md:px-8 pt-8 md:pt-6 pb-6 mt-20 md:mt-0 mb-6 md:mb-10 relative">
+    <div class="absolute top-0 md:top-10 -translate-y-3/4 md:translate-y-0 left-1/2 -translate-x-1/2 md:translate-x-0 md:left-6 w-24 md:w-40">
+        <img class="w-full" src="img/this/webp/southamerica-icon.webp" alt="">
+    </div>
+    <div>
+        <div class="encart-header mb-4">
+            <p class="text-xl font-semibold underline decoration-2">Le «cercle vertueux» de la cocaïne</p>
+        </div>
+        <div class="encart-body mb-4">
+            <p class="mb-4">Le trafic international de cocaïne en provenance d’Amérique du Sud a beaucoup augmenté au cours des dix dernières années.<span class="encart-tohide">..</span><span class="encart-hidden"> Dans une récente enquête dont les conclusions ont été publiées dans la revue académique <a href="https://jied.lse.ac.uk/" target="_blank" rel="noopener noreferrer" class="underline decoration-2 font-semibold">Journal of Illicit Economies and Development</a>, deux chercheurs se sont penchés sur cette évolution. Ils formulent l’hypothèse que la hausse du trafic serait due à une mondialisation de la logistique, «qui a entraîné d’importantes transformations techniques et politiques tout au long de la chaîne».</span>
+            </p>
+            <p class="encart-hidden">Selon cette étude, la logistique criminelle mondiale actuelle connecte «un plus grand nombre de producteurs et de détaillants, garantissant un marché sans monopole ni monopsone (un seul demandeur se trouve face à un nombre important d'offreurs)». Cette coopération crée un «cercle vertueux de croissance illicite» dans lequel «l'amélioration constante de la productivité en Amérique du Sud entraîne une augmentation de la demande des consommateurs en Europe et, plus récemment, en Afrique, en Asie et en Océanie.»
+            </p>
+          
+        </div>
+        <span class="btn-encart font-semibold underline decoration-2 cursor-pointer">Lire plus</span>
+    
+    </div>
+</div> 
+
+<p class="text-lg font-light mb-6">
+    Cette ancienne figure des nuits lausannoises fait partie des personnes qui dénoncent la situation à Lausanne depuis plus de quinze ans. Elle incarne l’exaspération d’une partie de la population du centre-ville face aux nuisances dues à la consommation de drogue, et ne croit plus à un véritable changement: «Tous les cinq ans avant les élections, ils font le ménage. On verra déjà si ça tient jusqu’en janvier».
+</p>
+
+<p class="text-lg font-light mb-6">
+  Sur la table, Francisco a posé une vieille édition d’»Un tramway nommé désir» en livre de poche. Et dans sa veste, il y a un roman de Marc Lévy. La littérature, c’est son truc. «Je philosophe», explique Francisco, qui a passé sa jeunesse dans des foyers.
+</p>
+
+<!-- SIMPLE -->
+<figure class="pt-4 mx-0 pb-6">
+    <div class="container">
+        <div class="w-full">
+            <img src="img/this/webp/chaos_lsne_livre_dsc_9001_2.webp" alt="Au mur, de l'humour et de la prévention sur fond acidulé">
+            <figcaption class="py-2 text-xs">On peut être addict et fan de littérature.
+            </figcaption>
+        </div>
+    </div>
+</figure>
+
+
+
+<p class="text-lg font-light mb-16 md:mb-20">
+    José, son voisin de table, relève sa manche, montre une énorme cicatrice. Une bagarre? Non. A la suite d’une injection, il a attrapé une infection appelée gangrène gazeuse, qui a fait sa réapparition récemment sur les champs de bataille ukrainiens. «Un médecin m’a sauvé le bras. Depuis, j’ai arrêté la coke», ajoute-t-il. A chacun sa guerre.
+</p>
+        </div>
+
+
+
+        <!-- ch2 vid -->
+        <div class="-mx-4 md:flex flex-row relative overflow-hidden aspect-square md:aspect-video">
+            <!-- Video Wrapper -->
+            <div class="video-wrapper absolute inset-0 h-full">
+                <!-- Video Background -->
+                <!--<video data-src="https://player.vimeo.com/progressive_redirect/playback/1061985121/rendition/1080p/file.mp4?loc=external&signature=092583ddb37c3f468fb358dd9eb1a092484e752cdeeca6d60a47738814aab9fc&user_id=196343104"
+                    class="w-full h-full object-cover video-js"
+                    autoplay muted loop playsinline
+                    poster="img/this/webp/poster-bateau.webp">
+                    <source type="video/mp4"/>
+                </video>-->
+                <!-- Placeholder (image de fond affichée avant le chargement de la vidéo) -->
+                <div class="video-placeholder absolute inset-0 w-full h-full bg-cover bg-center"
+                    style="background-image: url('img/this/webp/sacs.webp')">
+                </div>
+            </div>
+        </div>
+
+        <!-- ch2 txt -->
+        <div class="container mt-8 max-w-2xl relative">
+            <div class="text-center -mt-20 bg-white text-2xl md:text-5xl font-extrabold md:-mx-6 px-6 py-4 md:py-8  mb-4 md:mb-6">
+                <span>Sans-abrisme, mendicité: les maux parallèles</span>
+            </div>
+
+            <p class="lettrine text-lg font-light mb-6">
+            Partout en Europe, le narcotrafic prospère, au point d’être considéré aujourd'hui comme la principale menace pour la sécurité, avant même le terrorisme. Mais la problématique de la coke est aussi indissociable de phénomènes concomitants, comme la mendicité.
+            </p>
+
+            <p class="text-lg font-light mb-6">
+                De la gare au Tunnel, et de Chauderon à la rue de Bourg, les Lausannois  croisent de plus en plus, depuis quelques années, de consommateurs de drogue errant dans les rues à la recherche d’une «petite pièce». Par exemple ce jeune homme, rencontré un matin vers la Riponne, qui secoue les sous dans son gobelet, avec ses doigts tatoués à la manière d’un prisonnier du goulag. Il lui manque un franc pour s’acheter sa dose, explique-t-il, en comptant sa monnaie avec un sourire navré. 
+            </p>
+
+            
+
+        <p class="text-lg font-light mb-6">
+            D’autres s’assoient sur les trottoirs, comme Corrado, que nous revoyons un soir à la rue Centrale, frigorifié sous sa couverture. Lorsqu’il fait la manche, le Haut-Savoyard touche un gain journalier moyen de 20 à 30 francs. Les jours «sans», il gagne moins, voire beaucoup moins, et ça lui pèse terriblement sur le moral.
+        </p>
+
+        <!-- DOUBLE -->
+        <figure class="-mx-0 lg:-mx-32 xl:-mx-64 pt-4 pb-6">
+             <div class="grid gap-4 md:grid-cols-2">
+                <div class="">
+                    <img src="img/this/chaos_lsne_corrado_dsc_2850_2.jpg" alt="Les cahiers de sébastien, sous l'emprise de la drogue">
+                    <!-- <figcaption class="py-2 text-xs">
+                    Dans la partie laboratoire du bâtiment de Carrouge, Arnaud
+               Porta, diplômé en biologie de l'Université de Lausanne (UNIL),
+            aide un collaborateur à réaliser une huile de CBD.
+            </figcaption> -->   
+                </div>
+                <div class="">
+                    <img src="img/this/webp/bible.webp" alt="Les cahiers de sébastien, sous l'emprise de la drogue">
+                    <!-- <figcaption class="py-2 text-xs">
+                    Chaque geste et chaque mesure compte. Arnaud Porta connaît ses
+                    outils et veille au grain.
+            </figcaption> -->
+                </div>
+            </div>
+            <figcaption class="py-2 text-xs">Beaucoup de consommateurs mendient, car ils n’ont pas de revenus. Cette année, une nouvelle loi sur la mendicité est entrée en vigueur dans le canton de Vaud. Corrado accumule les amendes, mais il n’a pas les moyens de payer.</figcaption>
+        </figure>
+
+        <p class="text-lg font-light mb-6">
+            Cette année, une nouvelle loi sur la mendicité est pourtant entrée en vigueur dans le canton de Vaud, pour tenter d’endiguer le phénomène. Désormais, il est interdit de demander l’aumône dans les transports publics, les marchés, les terrasses ou devant les magasins. Les effets de ce changement semblent toutefois limités: Corrado accumule les amendes, mais il n’a pas les moyens de payer.
+        </p>
+
+        <p class="text-lg font-light mb-12">
+            De toute façon, il préférerait aller en prison. Pour passer l’hiver au chaud, refaire ses papiers qu’on lui a volés et travailler. Hélas pour lui,le système pénitentiaire vaudois est saturé, et cela fait partie du problème.
+        </p>
+
+        <blockquote class="w-4/5 mx-auto mb-12 border-t-2 border-b-2 py-4 border-black">
+            <span class="block font-semibold italic mb-4">Aujourd’hui, lorsque les gens perdent leur logement, ils n’arrivent pas à en retrouver un. Certains se retrouvent alors dans l’espace public, qui devient leur monde principal</span>
+            <span class="block font-normal text-base md:text-lg">- Frank Zobel, directeur adjoint d’Addiction Suisse</span>
+        </blockquote>
+
+        <p class="text-lg font-light mb-6">
+            L’arrivée massive de la coke, couplée au recul du cash, bouscule jusqu’aux mendiants «historiques» de Lausanne. C’est le cas de ces familles roms originaires de Roumanie, que l’on croise dans les rues depuis une quinzaine d’années. Désormais, il ne reste plus beaucoup de lieux où elles peuvent demander la charité. De toute façon, «les gens ne donnent plus rien», se désespère Iordan, rencontré place de l’Europe avec sa famille. Il ne trouve pas non plus de travail, même en CDD. La litanie est éternelle: pas de boulot, pas de logement. Pas de logement, pas de boulot.
+        </p>
+
+        <p class="text-lg font-light mb-6">
+            La problématique de la drogue aussi est indissociable de celle du sans-abrisme, et vice-versa. Selon <a href="https://www.lausanne.ch/apps/actualites/Next/serve.php?id=16947" target="_blank" rel="noopener noreferrer" class="underline font-semibold decoration-2">un rapport du Centre universitaire de médecine générale en santé publique de Lausanne (Unisanté)</a>, sur les 1400 personnes qui ont fréquenté les ECS entre mai 2024 et mars 2025, un tiers est SDF.
+        </p>
+
+        <figure class="pt-4 pb-6 -mx-0 lg:-mx-32 xl:-mx-64">
+            <div class="container">
+                <div class="w-full">
+                    <img src="img/this/webp/ch2b.webp" alt="Au mur, de l'humour et de la prévention sur fond acidulé">
+                    <figcaption class="py-2 text-xs">
+                        La situation actuelle bouscule aussi les mendiants «historiques» de Lausanne, comme cette famille rom. Dans la poussette, il y a un enfant de trois ans qui a toujours vécu dans la rue.
+                    </figcaption>
+                </div>
+            </div>
+        </figure>
+
+        
+
+      
+
+        <!-- VIDEO SLEEPIN-->
+        <div class="container max-w-2xl relative">
+
+            <p class="text-lg font-light mb-6 md:w-3/5">
+                 «Aujourd’hui,lorsque les gens perdent leur logement, ils n’arrivent plus à en retrouver un, explique Frank Zobel, directeur adjoint d’Addiction Suisse. Certains se retrouvent alors dans l’espace public, qui devient leur monde principal. Or, c’est là que l’on est exposé au deal, à la prostitution, à la mendicité et aux revenus illégaux.» 
+            </p>
+
+
+            <p class="text-lg font-light mb-6 md:w-3/5">
+                D’après différentes estimations, Lausanne compte quelque 400 à 700 sans-abris. Dans les hébergements d’urgence, les places sont chères, même si la prestation est gratuite. Tous les soirs, des dizaines de gens passent la nuit dehors, malgré une augmentation du nombre de lits ces dernières années. Depuis une dizaine d’années, la ville effectue un tri en amont, ce qui laisse beaucoup de personnes sur le carreau. Cette politique est remise en question. Le 2 décembre, un nouveau collectif composé de professionnels du bas-seuil et porté par le syndicat SSP a lancé un «appel pour un accueil universel»:
+            </p>
+
+            <figure class="pt-4 mx-0 pb-6 md:absolute top-1/2 md:-translate-y-1/2 left-3/4 w-full md:w-6/12 md:mb-6 mx-auto">
+                <div style="padding:177.78% 0 0 0;position:relative;"><iframe src="https://player.vimeo.com/video/1145619428?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" referrerpolicy="strict-origin-when-cross-origin" style="position:absolute;top:0;left:0;width:100%;height:100%;" title="ENQUETE_SDF_EDIT_LONGREAD_1"></iframe></div><script src="https://player.vimeo.com/api/player.js"></script>
+            </figure>
+
+            
+
+             <p class="text-lg font-light mb-6 md:w-3/5">
+                Depuis longtemps, la capitale vaudoise attire quantité de personnes venues de l’extérieur. A l’image de ce jeune Niçois croisé à la soupe populaire, un des derniers lieux de Lausanne offrant un accueil inconditionnel. Il espère trouver du travail, parce qu’en France, «on ne peut pas vivre avec le smic.» A côté de lui, il y a un «auto-entrepreneur» malheureux venu de la région de Vezoul. Très propre sur lui, il explique être venu à Lausanne pour se «reposer et profiter des prestations gratuites.» 
+            </p>
+
+        </div>
+
+        <figure class="pt-4 pb-6">
+            <div class="container">
+                <div class="w-full">
+                    <img
+                    src="img/this/webp/chaos_lausanne_soupe_dsc_1050_2.webp"
+                    alt="Au mur, de l'humour et de la prévention sur fond acidulé"
+                    />
+                    <figcaption class="py-2 text-xs">
+                       La soupe populaire, à la rue Centrale, distribue de la nourriture sans restriction cinq jours par semaine à midi et tous les soirs (250 couverts en moyenne). Elle est l’un des derniers lieux de Lausanne à offrir un accueil inconditionnel.
+                    </figcaption>
+                </div>
+            </div>
+        </figure>
+
+        <!-- VIDEO SLEEPIN-->
+       
+
+            <p class="text-lg font-light mb-6">
+                Ces dernières n’ont pourtant rien d’enviable, assure Valentin, veilleur de nuit au sleep-in, qui dispose de 35 lits à Renens. «La théorie de l’appel d’air est fantasmagorique. Dans les hébergements d’urgence, les prestations sont catastrophiques. C’est un enfer, avec du bruit, des punaises de lit et des voisins de chambre qui décompensent.» Selon lui, «la plupart des gens sont là parce qu’ils ont fui leur pays, et non pas en raison des conditions d’accueil».
+            </p>
+
+
+            
+
+
+            <p class="text-lg font-light mb-6">
+                De toute façon, rien qu’au sleep-in, 19 personnes ont été refusées chaque soir en moyenne en 2025. On les retrouve dans les rues, les caves, les halls d’immeubles du centre-ville, dont elles s’échangent les codes. Certaines dorment même sous des tentes ou dans des cabanons, à l’image de ces deux hommes qui ont accepté de nous laisser entrer dans leur abri de fortune, au centre de Lausanne.
+            </p>
+
+             <p class="text-lg font-light mb-6">
+                Le plus jeune, 47 ans, vient de l’Est. Le plus âgé est un maçon originaire d’Italie. Après avoir travaillé en Suisse de longues années, tous deux ont un permis C. Mais un loyer qui augmente suite à des rénovations, une tendance à la consommation d’alcool ou de psychotropes, et c’est la dégringolade. «Quand il fait très froid, on se couche dos à dos pour se réchauffer», explique le plus jeune, qui souhaite garder l’anonymat.
+            </p>
+
+       
+        
+
+        
+
+       
+
+        <!-- DOUBLE -->
+            <figure class="-mx-0 lg:-mx-32 xl:-mx-64 pt-4 pb-6">
+                <div class="grid gap-4 md:grid-cols-2">
+                    <div class="">
+                        <img
+                        src="img/this/webp/chaos_lsne_sdf_dsc_1233_2.webp"
+                        alt="Les cahiers de sébastien, sous l'emprise de la drogue"
+                        />
+                        <!-- <figcaption class="py-2 text-xs">
+                        Dans la partie laboratoire du bâtiment de Carrouge, Arnaud
+                        Porta, diplômé en biologie de l'Université de Lausanne (UNIL),
+                        aide un collaborateur à réaliser une huile de CBD.
+                    </figcaption> -->
+                </div>
+                <div class="">
+                    <img
+                    src="img/this/webp/chaos_lsne_sdf_dsc_1251_2.webp"
+                    alt="Les cahiers de sébastien, sous l'emprise de la drogue"
+                    />
+                    <!-- <figcaption class="py-2 text-xs">
+                    Chaque geste et chaque mesure compte. Arnaud Porta connaît ses
+                    outils et veille au grain.
+                </figcaption> -->
+            </div>
+        </div>
+        <figcaption class="py-2 text-xs">Un cabanon du centre-ville sert d’abri à deux hommes qui ont perdu leur logement. Après avoir travaillé de nombreuses années en Suisse, ils ont des permis C. Mais ils ont peur de les perdre s’ils demandent l’aide sociale.</figcaption>
+        </figure>
+
+       
+
+        <p class="text-lg font-light mb-6">
+            Autrefois consommateur de cocaïne, il assure avoir tout arrêté. Mais lui aussi est pourchassé par la scoumoune. «Je sors de la merde, puis je retourne dans la merde». Dans une logique de survie, il connaît toutes les astuces pour voler. Il montre son pull, son pantalon, ses chaussures, des vêtements de marques «outdoor», chouravés dans des grandes surfaces. «Si la société n’est pas correcte avec toi, tu n’es pas correct avec la société. Par contre, je ne vole jamais des particuliers. J’ai quand même une éthique».
+        </p>
+
+         <figure class="pt-4 pb-6 -mx-0 w-4/5 md:w-3/5 mx-auto">
+            <div class="container">
+                <div class="w-full">
+                    <img
+                    src="img/this/webp/chaos_lsne_sdf_dsc_1200_2.webp"
+                    alt="Au mur, de l'humour et de la prévention sur fond acidulé"
+                    />
+                    <figcaption class="py-2 text-xs">
+                       Dans le cabanon, de nombreux objets et produits ont été dérobés dans des grandes surfaces. «Je ne vole jamais des particuliers. J’ai quand même une éthique», commente l’un des deux hommes.
+                    </figcaption>
+                </div>
+            </div>
+        </figure>
+
+        <p class="text-lg font-light mb-16 md:mb-20">
+            Dans les rues de Lausanne, un marché parallèle fonctionne sur la base de larcins, explique un travailleur du terrain: «Certains volent des vélos, de la viande pour la revendre aux Roms, des sous-vêtements qu’ils tentent de faire racheter aux prostituées.» 
+        </p>
+        </div>
+
+<!-- ch3 vid -->
+<div class="-mx-4 md:flex flex-row relative overflow-hidden aspect-square md:aspect-video">
+    <!-- Video Wrapper -->
+    <div class="video-wrapper absolute inset-0 h-full">
+        <!-- Video Background -->
+        <!-- <video data-src="https://player.vimeo.com/progressive_redirect/playback/1061987795/rendition/1080p/file.mp4?loc=external&signature=bcfb4edd934d11ab3e73be19b672c06586d27eccd038d123f38c1d9f47abb15e&user_id=196343104"
+            class="w-full h-full object-cover video-js"
+            autoplay muted loop playsinline
+            poster="img/this/webp/poster-colline.webp">
+            <source type="video/mp4"/>
+        </video> -->
+        <!-- Placeholder (image de fond affichée avant le chargement de la vidéo) -->
+        <div class="video-placeholder absolute inset-0 w-full h-full bg-cover bg-center"
+            style="background-image: url('img/this/webp/ch3.webp')">
+        </div>
+    </div>
+</div>
+
+<!-- ch3 txt -->
+<div class="container mt-8 max-w-2xl relative">
+    <div class="text-center -mt-20 bg-white text-2xl md:text-5xl font-extrabold md:-mx-6 px-6 py-4 md:py-8  mb-4 md:mb-6">
+        Habitants de l’hypercentre:<br>le gros ras-le-bol
+    </div>
+
+    <p class="lettrine text-lg font-light mb-6">
+        A Lausanne, la Municipalité sous pression a confirmé la fusion à terme des deux ECS et leur déménagement dans un lieu de la ville encore non communiqué. Parallèlement, la présence policière a été renforcée. Peu après, les cabanons du marché de Noël se sont installés sous les lumières clignotantes du centre, faisant oublier les abris de fortune, du moins provisoirement.  
+    </p>
+
+   
+
+    <p class="text-lg font-light mb-6">
+        Car sous le couvercle, le chaos bout toujours. Et cela risque même d’empirer, avertissent des professionnels du terrain. Certains prédisent un étalement de la problématique dans la ville, qui aurait déjà commencé.
+    </p>
+
+    <!-- SIMPLE LARGE -->
+    <figure class="float-right pt-4 pb-6 -mx-0 lg:-mx-32 xl:-mx-64">
+        <div class="container">
+            <div class="w-full">
+                <img src="img/this/ser.jpg" alt="Au mur, de l'humour et de la prévention sur fond acidulé">
+                <figcaption class="py-2 text-xs">
+                    Les seringues usagées (ici à la Riponne avant le renforcement policier)sont source de stress pour les habitants du centre-ville qui tombent dessus, notamment quand ils ont des enfants.
+                </figcaption>
+            </div>
+        </div>
+    </figure>       
+
+
+    <p class="text-lg font-light mb-6">
+        En réalité, les nuisances se répercutent déjà depuis longtemps dans un périmètre très large autour de la Riponne et du Vallon. L’association SYSTMD est chargée de nettoyer les déchets liés à la consommation de psychotropes sur l’espace urbain. Actuellement, elle effectue des tournées neuf fois par semaine, du lundi au samedi. Son rayon d’action? Sept kilomètres.
+    </p>
+
+    
+
+<p class="text-lg font-light mb-6">
+    Sur le trajet, on trouve des seringues, des préservatifs, des vêtements usagés et des déchets en tout genre, auxquels s’ajoutent ceux des fêtards des nuits lausannoises. Sans compter ce qui a précédé. Ces dernières semaines, Blick a recueilli différents témoignages décrivant des scènes dantesques. Comme celle de ce dealer prenant une consommatrice de drogue contre un mur, à la rue Centrale. La précarisation des consommateurs a marqué le retour, pour certaines femmes dépendantes, de la prostitution pour financer leurs doses.
+</p>
+
+<div class="container max-w-2xl relative">
+
+    <p class="text-lg font-light mb-6 md:w-3/5 ml-auto">
+       Dans un immeuble du même quartier, une cour intérieure à l’abri des regards attire les personnes cherchant un coin pour consommer ou se poser pour la nuit. Des habitants sont confrontés à des seringues usagées, des étrons humains, des compresses de sang, des paquets qui disparaissent de sous les boîtes aux lettres. «Quelqu’un qui dort là parce qu’il fait froid, je ne vais pas le blâmer, témoigne un locataire. Mais j’ai une fille de cinq ans. Quand les gens se piquent, je crie depuis le balcon, et parfois j’appelle la police. Malheureusement, elle met trop de temps pour venir.»
+    </p>
+
+    <!-- RAPIN -->
+    <figure class="mx-auto pt-4 pb-6 lg:absolute top-1/2 lg:-translate-y-1/2 -left-40 xl:-left-60">
+        <div class="card mx-auto">
+            <div class="front">
+                <div class="card-bg absolute top-0 right-0 bottom-0 left-0 overflow-hidden">
+                    <video class="w-full h-full object-cover" autoplay muted loop playsinline poster="img/this/webp/poster-rapin.png">
+                        <source src="https://www.prod.storytelling.blick.ch/fr/__is_embed_somewhere/video/affiche_boucle_350_x_500.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="gradient absolute top-0 right-0 bottom-0 left-0 z-10"></div>
+                <div class="card-frame absolute top-3 right-3 bottom-3 left-3 border-4 border-white z-10"></div>
+                <!--<div class="card-labels absolute z-10 top-7 w-full">
+                    <span class="card-label1 block text-3xl md:text-4xl leading-none text-white antialiased font-semibold mb-1">Fabio, 55 ans</span>
+                    <span class="card-label2 block text-lg md:text-xl leading-none text-white antialiased font-sans text-light">Consomme depuis 30 ans</span>
+                </div>-->
+                <div class="card-labels absolute z-10 bottom-28 w-full">
+                    
+                    <span class="italic font-semibold block text-xl md:text-2xl leading-none text-white antialiased font-sans px-4 mb-2">«Cette ville que j’aimais, je ne m’y rends plus que contraint et forcé»</span>
+                    <span class="card-label1 block text-lg leading-none text-white antialiased font-light">– Olivier</span>
+                </div>
+                <button class="absolute bottom-7 mx-auto rounded-full text-lg  bg-purple-200 px-6 py-3 z-10"><span class="block float-left mr-2">Son témoignage</span><img src="img/this/arrow.svg" alt="" class="mt-1.5"></button>
+            </div>
+            <div class="back bg-purple-200 p-8">
+                <div class="card-slider relative w-full h-full overflow-visible">
+                    <div class="slides-container">
+                        <div class="slide active flex items-center justify-center">
+                            <p class="italic text-center text-base">
+                            Il a vécu dans différents quartiers, avant de quitter définitivement le chef-lieu pour l’Est lausannois.»Cette ville que j’aimais, je la déteste aujourd’hui, comme beaucoup de gens, explique Olivier Rapin. Je m’y rends pour mes rendez-vous chez le dentiste, contraint et forcé. Et je vous garantis que de nombreux retraités de Lutry pensent comme moi.» 
+                            </p>
+                        </div>
+                        <div class="slide flex items-center justify-center">
+                            <p class="italic text-center text-base">
+                            Cet ancien juriste d’entreprise en veut beaucoup aux autorités lausannoises et vaudoises successives d’avoir «laissé la situation se dégrader» en matière de drogue. «Les Espaces de Consommation, c’est d’une ambiguïté formidable. On permet aux gens de consommer, mais on ne leur fournit pas la drogue. La situation s’est tellement dégradée que je commence à me dire qu’on ferait mieux de contrôler le marché.»
+                            </p>
+                        </div>
+
+                        <div class="slide flex items-center justify-center">
+                            <p class="italic text-center text-base">
+                                Pour contrer son impuissance, Olivier Rapin a conçu deux affiches, avec des slogans comme «oui aux plaisirs de la vie, non à la drogue qui tue et à ceux qui la vendent», avec l’aide d’un ami graphiste. 
+                            </p>
+                        </div>
+
+                        <div class="slide flex items-center justify-center">
+                            <p class="italic text-center text-base">
+                            Ces derniers mois, il a arpenté Lausanne pour les scotcher en différents endroits, comme l’Hôtel de ville, l’Hôtel de police ou des écoles professionnelles. «Je ne me fais pas d’illusion concernant l’impact sur les jeunes. L’idée est aussi de faire honte aux autorités qui n’en font pas assez, ce qui oblige les citoyens à s’en mêler.»
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <!-- Pagination -->
+                    <div class="pagination absolute -bottom-4 left-0 right-0 flex items-center justify-center gap-4">
+                        <button class="prev-btn rounded-full bg-black hover:bg-gray-600 p-3 transition-colors disabled:opacity-30 disabled:cursor-not-allowed">
+                            <img src="img/this/arrow2.svg" alt="Précédent" class="w-4 h-4 rotate-180">
+                        </button>
+                        <span class="page-indicator text-sm font-semibold">1/3</span>
+                        <button class="next-btn rounded-full bg-black hover:bg-gray-600 p-3 transition-colors disabled:opacity-30 disabled:cursor-not-allowed">
+                            <img src="img/this/arrow2.svg" alt="Suivant" class="w-4 h-4">
+                        </button>
+                    </div>
+                </div>
+                <button class="mx-auto card-close absolute -top-3 -right-3 rounded-full text-lg  text-yellow-200 bg-black hover:bg-gray-600 px-6 py-6"><img src="img/this/cross.svg" alt="" class="absolute w-4 h-4 top-1/2 left-1/2 -translate-x-1/2  -translate-y-1/2"></button>
+            </div>
+        </div>
+    </figure>
+
+    <p class="text-lg font-light mb-12 md:w-3/5 ml-auto">
+      Dans l’hypercentre, des habitants expliquent qu'ils hésitent à porter leurs bijoux, sortir leurs belles voitures. Ils témoignent de vols dans les appartements en pleine journée.«Ma mère ne nous rend plus visite. Pour une personne âgée qui a connu le Lausanne d’avant, ce n’est plus possible», assure Maxime, quadragénaire établi à Bel-Air. Les statistiques de 2024 montrent une augmentation des vols, tous types confondus, depuis 2021. Mais on est encore loin de 2012, où le nombre de vols enregistrés par la police lausannoise représentait le double de ce qu’il est aujourd’hui.
+    </p>
+    
+</div>
+
+<blockquote class="w-4/5 mx-auto mb-12 border-t-2 border-b-2 py-4 border-black">
+    <span class="block font-semibold italic mb-4">Quelqu’un qui dort là parce qu’il fait froid, je ne vais pas le blâmer. Mais j’ai une fille de cinq ans. Quand les gens se piquent, je crie depuis le balcon, et parfois j’appelle la police</span>
+    <span class="block font-normal text-base md:text-lg">- Un habitant de la rue Centrale</span>
+</blockquote>
+
+<p class="text-lg font-light mb-6">
+    Reste que certains ont carrément pris Lausanne en «détestation». Après avoir passé toute sa vie dans la capitale vaudoise, Olivier Rapin a déménagé dans l’Est lausannois. La ville, il ne s’y rend plus que «contraint et forcé», pour voir son dentiste ou placarder des affiches anti-drogue qu’il a conçues avec un ami graphiste.
+</p>
+
+<p class="text-lg font-light mb-6">
+    «C’est devenu limite intenable, résume Maria-Isabel, dont l’immeuble donne sur la rue des Terreaux. Entre les dealers, les consommateurs, les mendiants et les gens sous curatelle, on a l’impression de vivre dans un asile de fous en permanence. C’est très stressant.» Comme la quasi-totalité des habitants consultés, elle ne comprend pas pourquoi les personnes dépendantes ne sont pas mieux prises en charge.
+</p>
+
+<div class="container max-w-2xl relative">
+
+    <p class="text-lg font-light mb-6 md:w-3/5">
+      Dans le bâtiment où elle vit, on entre par une porte automatique, qui met de longues secondes à se refermer. Des médecins, des ostéopathes y ont leur cabinet, ce qui provoque des allées et venues incessantes. Résultat: des personnes s’introduisent pour consommer à l’abri.
+    </p>
+
+    <!-- ELLA -->
+    <figure class="mx-auto lg:absolute top-1/2 lg:-translate-y-1/2 -right-40 xl:-right-60 mb-6">
+        <div class="card mx-auto">
+            <div class="front">
+                <div class="card-bg absolute top-0 right-0 bottom-0 left-0 overflow-hidden">
+                    <video class="w-full h-full object-cover" autoplay muted loop playsinline poster="img/this/webp/poster-ella.png">
+                        <source src="https://www.prod.storytelling.blick.ch/fr/__is_embed_somewhere/video/terreaux_proche_350_x_500.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="gradient absolute top-0 right-0 bottom-0 left-0 z-10"></div>
+                <div class="card-frame absolute top-3 right-3 bottom-3 left-3 border-4 border-white z-10"></div>
+                <!--<div class="card-labels absolute z-10 top-7 w-full">
+                    <span class="card-label1 block text-3xl md:text-4xl leading-none text-white antialiased font-semibold mb-1">Fabio, 55 ans</span>
+                    <span class="card-label2 block text-lg md:text-xl leading-none text-white antialiased font-sans text-light">Consomme depuis 30 ans</span>
+                </div>-->
+                <div class="card-labels absolute z-10 bottom-28 w-full">
+                    
+                    <span class="italic font-semibold block text-xl md:text-2xl leading-none text-white antialiased font-sans px-4 mb-2">«J’écoute les histoires des consommateurs, qui sont souvent horribles»</span>
+                    <span class="card-label1 block text-lg leading-none text-white antialiased font-light">– Ella</span>
+                </div>
+                <button class="absolute bottom-7 mx-auto rounded-full text-lg  bg-purple-200 px-6 py-3 z-10"><span class="block float-left mr-2">Son témoignage</span><img src="img/this/arrow.svg" alt="" class="mt-1.5"></button>
+            </div>
+            <div class="back bg-purple-200 p-8">
+                <div class="card-slider relative w-full h-full overflow-visible">
+                    <div class="slides-container">
+                        <div class="slide active flex items-center justify-center">
+                            <p class="italic text-center text-base">
+                            Ella, 21 ans, vit avec sa famille dans un immeuble historique du quartier de Bel-Air, dont la porte d’entrée automatique met sept longues secondes à se refermer. Lorsqu’elle rentre chez elle après une soirée, elle compte dans sa tête, en espérant que personne n’en profite pour pénétrer dans le bâtiment.
+                            </p>
+                        </div>
+                        <div class="slide flex items-center justify-center">
+                            <p class="italic text-center text-base">
+                            La jeune femme a vu la situation se dégrader depuis qu’elle s’est installée au centre-ville, en 2020.»Avant, je vivais dans l’Est lausannois. L’ambiance n’a rien à voir.» 
+                            </p>
+                        </div>
+
+                        <div class="slide flex items-center justify-center">
+                            <p class="italic text-center text-base">
+                        Ces dernières années, plusieurs habitants de la maison ont trouvé des personnes consommant de la drogue dans les couloirs. Il y a quelques semaines, un jeune couple avec un bébé aurait quitté l’immeuble en raison de ces nuisances.
+                            </p>
+                        </div>
+                        <div class="slide flex items-center justify-center">
+                            <p class="italic text-center text-base">
+                       Ella travaille aussi dans un café de la rue Centrale, qui se trouve en-dessous d’un centre d’accueil pour personnes dépendantes.»J’écoute leurs histoires, qui sont souvent horribles. Il y en a qui ont commencé à consommer à 13 ans, on n’arrive plus à leur donner un âge.» 
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <!-- Pagination -->
+                    <div class="pagination absolute -bottom-4 left-0 right-0 flex items-center justify-center gap-4">
+                        <button class="prev-btn rounded-full bg-black hover:bg-gray-600 p-3 transition-colors disabled:opacity-30 disabled:cursor-not-allowed">
+                            <img src="img/this/arrow2.svg" alt="Précédent" class="w-4 h-4 rotate-180">
+                        </button>
+                        <span class="page-indicator text-sm font-semibold">1/3</span>
+                        <button class="next-btn rounded-full bg-black hover:bg-gray-600 p-3 transition-colors disabled:opacity-30 disabled:cursor-not-allowed">
+                            <img src="img/this/arrow2.svg" alt="Suivant" class="w-4 h-4">
+                        </button>
+                    </div>
+                </div>
+                <button class="mx-auto card-close absolute -top-3 -right-3 rounded-full text-lg  text-yellow-200 bg-black hover:bg-gray-600 px-6 py-6"><img src="img/this/cross.svg" alt="" class="absolute w-4 h-4 top-1/2 left-1/2 -translate-x-1/2  -translate-y-1/2"></button>
+            </div>
+        </div>
+    </figure>
+
+
+
+    <p class="text-lg font-light mb-6 md:w-3/5">
+       Habitante de la même maison avec sa fille Ella, Rachel tombe régulièrement sur des consommateurs de drogue dans le couloir. «L’hiver dernier, cela a atteint des niveaux records.» Elle cherche généralement le dialogue: «Je suis respectueuse, parce que ces personnes sont avant tout des êtres humains en souffrance, reflets de notre société malade. Mais récemment, j’ai eu affaire à quelqu’un d’agressif qui ne voulait pas partir. J’ai dû appeler la police, à contre-coeur.»
+    </p>
+    
+</div>
+
+<p class="text-lg font-light mb-6">
+   Outre les consommateurs qu’elle rencontre sur son palier, Rachel s’interroge aussi sur la présence des dealers en bas de chez elle. «Je sais que ce sont des maillons faibles. Leur présence est souvent instrumentalisée. Avec le risque d’encourager les raccourcis et une politique répressive susceptible de pénaliser la communauté afrodescendante, dont je fais partie».
+ 
+</p>
+
+<p class="text-lg font-light mb-6">
+  Rédacteur en chef du journal Lausanne Cités, Fabio Bonavita reçoit de nombreux témoignages de lecteurs en colère. »J’aime passionnément Lausanne. Mais en cinq ans, j’ai vu la ville changer. La Municipalité répond souvent que c’est partout comme ça. Mais à Zurich, à Berne, et même à Genève, ce n’est pas de cette ampleur», assure-t-il.
+</p>
+
+    <!-- SIMPLE -->
+    <figure class="pt-4 mx-0 pb-6">
+        <div class="container">
+            <div class="w-full">
+                <img src="img/this/webp/chaos_lsne_olivier_rapin__dsc_0978_2.webp" alt="Au mur, de l'humour et de la prévention sur fond acidulé">
+                <figcaption class="py-2 text-xs">Olivier Rapin, retraité, a conçu des affiches de prévention contre la drogue qu’il placarde dans les rues de Lausanne.
+                </figcaption>
+            </div>
+        </div>
+    </figure>
+
+<p class="text-lg font-light mb-16 md:mb-20">
+   Le journal gratuit est tiré chaque semaine à 180’000 exemplaires et distribué dans tout Lausanne et les communes limitrophes. Il fait régulièrement ses gros titres sur la situation sanitaire et sécuritaire. Pour le rédacteur en chef, l’image de la ville est nettement péjorée par la «bordélisation» actuelle: «Prenons l’exemple d’un touriste qui arrive par la gare. S’il monte à pied jusqu’à la Riponne, il verra des travaux, des arcades vides, des mendiants et des dealers. Et puis, les gens s’inquiètent. Aujourd’hui c’est la coke, demain le Fentanyl?»
+</p>
+</div>
+
+<!-- ch4 vid -->
+<div class="-mx-4 md:flex flex-row relative overflow-hidden aspect-square md:aspect-video">
+    <!-- Video Wrapper -->
+    <div class="video-wrapper absolute inset-0 h-full">
+        <!-- Video Background -->
+        <!-- <video data-src="https://player.vimeo.com/progressive_redirect/playback/1061987266/rendition/1080p/file.mp4?loc=external&signature=16fd090609a860b164c6e348583e65f7705a12984c9b53769078e91e3d81c12f&user_id=196343104"
+            class="w-full h-full object-cover video-js"
+            autoplay muted loop playsinline
+            poster="img/this/webp/poster-camion.webp">
+            <source type="video/mp4"/>
+        </video> -->
+        <!-- Placeholder (image de fond affichée avant le chargement de la vidéo) -->
+        <div class="video-placeholder absolute inset-0 w-full h-full bg-cover bg-center"
+            style="background-image: url('img/this/webp/deal.webp')">
+        </div>
+    </div>
+</div>
+
+<!-- ch4 txt -->
+<div class="container mt-8 max-w-2xl relative">
+    <div class="text-center -mt-20 bg-white text-2xl md:text-5xl font-extrabold md:-mx-6 px-6 py-4 md:py-8  mb-4 md:mb-6">
+        Deal, guerres de territoire et police à bout de souffle
+    </div>
+
+    <p class="lettrine text-lg font-light mb-6">
+        Ce n’est un secret pour aucun Lausannois depuis 2018, année où le réalisateur Fernand Melgar a mis la problématique sur la place publique: les dealers de cocaïne sont généralement des migrants déboutés de l’asile originaires d’Afrique de l’ouest. Malgré le tsunami de coke qui s’est déversé sur la capitale vaudoise ces dernières années, le marché et ses acteurs n’ont pas changé, contrairement à d’autres villes.
+    </p>
+
+   
+
+
+
+<p class="text-lg font-light mb-6">
+   Ces dealers sont une population de «petites mains» qui a souvent, elle aussi, recours aux abris d’urgence, quand elle ne dort pas dans la rue ou dans l’un des nombreux squats en périphérie du centre. En général, ils vendent aussi de la marijuana, mais ne consomment pas de drogue dure.
+</p>
+
+<!-- DOUBLE -->
+<figure class="-mx-0 lg:-mx-32 xl:-mx-64 pt-4 pb-6">
+    <div class="grid gap-4 md:grid-cols-2">
+        <div class="">
+            <img src="img/this/webp/bus.webp" alt="Les cahiers de sébastien, sous l'emprise de la drogue">
+            <!-- <figcaption class="py-2 text-xs">
+            Dans la partie laboratoire du bâtiment de Carrouge, Arnaud
+            Porta, diplômé en biologie de l'Université de Lausanne (UNIL),
+            aide un collaborateur à réaliser une huile de CBD.
+            </figcaption> -->
+        </div>
+        <div class="">
+            <img src="img/this/webp/spray.webp" alt="Les cahiers de sébastien, sous l'emprise de la drogue">
+            <!-- <figcaption class="py-2 text-xs">
+            Chaque geste et chaque mesure compte. Arnaud Porta connaît ses
+            outils et veille au grain.
+            </figcaption> -->
+        </div>
+    </div>
+    <figcaption class="py-2 text-xs">Du deal a également lieu sur certaines lignes de bus, comme nous avons pu l’observer en compagnie de Lella Toth, habitante du quartier Riponne-Tunnel. Celle que l’on surnomme la «dame aux chihuahuas» monte souvent promener ses chiens sur les hauts de la ville. 
+    </figcaption>
+</figure>
+
+<p class="text-lg font-light mb-6">
+   En plus des trottoirs, on les voit dans les bus. Pour promener ses chihuahuas dans la nature, Lella Toth emprunte souvent les lignes 7 et 16, qui rejoignent les hauts de la ville. Des dealers y vendent leur marchandise sous les yeux des passagers, comme nous avons pu le constater.  
+</p>
+
+
+<p class="text-lg font-light mb-12">
+    A côté de ces profils, on trouve également des personnes originaires du Maghreb actives dans la revente de cannabis, voire de cocaïne et de médicaments, selon Damien*, travailleur de terrain.
+</p>
+
+<blockquote class="w-4/5 mx-auto mb-12 border-t-2 border-b-2 py-4 border-black">
+    <span class="block font-semibold italic mb-4">Il y a du racket, des remises à l’ordre, des prises de territoire. On a atteint un point culminant</span>
+    <span class="block font-normal text-base md:text-lg">- un travailleur de terrain</span>
+</blockquote>
+
+
+
+
+
+
+
+<p class="text-lg font-light mb-6">
+    Ces derniers mois à la Riponne, la situation s’était en outre compliquée avec l’apparition de nouveaux profils, qui ont bouleversé le semblant d’ordre maintenu jusque-là par des «anciens» du quartier. D’après des témoignages concordants, il s’agit de personnes venues de France ou du Maghreb, souvent consommatrices de certaines substances et actives dans le deal. «Ce sont des groupes qui passent d’une ville européenne à l’autre, explique Damien. Ils flairent le marché et cherchent à se l’approprier.»
+</p>
+
+
+
+<p class="text-lg font-light mb-8">
+   Conséquence: une augmentation de la violence. «Il y a du racket, des remises à l’ordre, des prises de territoire, liste Damien. Une personne qui dealait des médicaments s’est pris une trottinette dans la tête. On a atteint un point culminant.» Ces délinquants, dont on retrouve le profil en lien avec d’autres larcins comme des vols de colliers, demandent <a class="font-semibold underline decoration-2" target="_blank" href="https://www.blick.ch/fr/suisse/suisse-ludc-veut-sevir-contre-les-criminels-du-maghreb-id21499038.html">d’énormes ressources à la police en Suisse.</a>
+</p>
+
+<p class="text-lg font-light mb-8">
+   Les chiffres de la criminalité fournis par l’Office fédéral de la statistique placent Lausanne en tête des villes les plus dangereuses de Suisse. Mais les autorités contestent ce classement, jugeant la comparaison entre les villes douteuse.
+</p>
+
+<p id="chart-title" class="text-normal font-semibold border-t-2 border-black pt-6">
+    Criminalité dans les villes suisses<br>
+    <span class="text-sm font-base opacity-50">Délits de violence pour 1000 habitants. Comparaison entre les villes de plus de 30'000 habitants, en 2024 - Source: OFS</span>
+</p>
+<div id="chart2" class="mb-8 border-b-2 border-black"></div>
+
+
+<p class="text-lg font-light mb-6">
+    Depuis l’instauration d’une présence en uniforme H24, les personnes se sont dispersées et un semblant de calme est revenu à la Riponne. Mais la situation a eu également des répercussions sur des habitants. Cet été, Lella Toth raconte avoir été victime d’une agression avec une amie en passant à 20h devant l’Espace récréatif de la Grenette pour rentrer chez elle. «Des drogués nous ont suivies en criant des insultes et en lançant une grosse barre de métal contre nous.» Elle ajoute que «les bancomats aux abords de la Riponne sont devenus dangereux car il y a des toxico-dépendants en trottinettes électriques qui suivent les gens pour les agresser et les voler. J’ai moi-même dû accompagner mon papa, qui avait peur de s’y rendre seul.»
+</p>
+
+<p class="text-lg font-light mb-6">
+    Seuls aussi pour faire face à ces phénomènes, qui se cumulent et finissent par former un mille-feuille bien écoeurant, il y a, bien sûr, les agents de la police municipale. Avant l’ouverture de l’ECS de la Riponne au printemps 2024, un dispositif appelé ORDRE (Force Dédiée) a été mis en place. 
+</p>
+
+<!-- SIMPLE LARGE -->
+<figure class="float-right pt-4 pb-6 -mx-0 lg:-mx-32 xl:-mx-64">
+    <div class="container">
+        <div class="w-full">
+            <img src="img/this/chaos_lsne_local_injection_dsc_9863_2.jpg" alt="Au mur, de l'humour et de la prévention sur fond acidulé">
+            <figcaption class="py-2 text-xs">
+                Un dispositif policier appelé ORDRE (Force Dédiée) a été mis en place avec l’ouverture de l’Espace de Consommation de la Riponne. Il a été renforcé à la mi-novembre. Depuis, des agents patrouillent en binôme H24 dans le secteur
+            </figcaption>
+        </div>
+    </div>
+</figure>
+
+<p class="text-lg font-light mb-6">
+   Mais alors qu’une réforme policière visait une diversification des tâches, la plupart des policiers de terrain ont consacré l’essentiel de leur temps à ce dispositif. «Quand un agent passe un an à s’occuper de deal, de consommation de drogue et de violence dans la rue, ce n’est pas la même personne au début et à la fin de l’année. Derrière chaque policier, il y a un être humain», souligne un représentant du comité de l’Association des fonctionnaires de police de Lausanne (AFPL). 
+</p>
+
+<p class="text-lg font-light mb-12">
+   Notre interlocuteur rappelle que les autorités de police ne voyaient pas d’un bon œil l’ouverture d’un Espace de Consommation Sécurisé au centre-ville, par crainte d’une dégradation sécuritaire. La municipale Emilie Moeschler, qui s’exprimait lors de la conférence de presse du 11 novembre, maintient quant à elle qu’il s’agissait de «la meilleure des solutions» à l’époque.
+</p>
+
+<blockquote class="w-4/5 mx-auto mb-12 border-t-2 border-b-2 py-4 border-black">
+    <span class="block font-semibold italic mb-4">Quand un agent passe un an à s’occuper de deal, de consommation de drogue et de violence dans la rue, ce n’est pas la même personne au début et à la fin de l’année. Derrière chaque policier, il y a un être humain</span>
+    <span class="block font-normal text-base md:text-lg">- Un représentant du comité de l’Association des fonctionnaires de police de Lausanne</span>
+</blockquote>
+
+<p class="text-lg font-light mb-6">
+  Mais l’AFPL estime ne pas avoir eu les moyens de faire face: «Cela fait deux ou trois ans que la police lausannoise est au bout du rouleau. L’opérationnel est en sous-effectif et derrière, la chaîne pénale et le système carcéral sont saturés. Certaines grosses opérations, <a class="font-semibold underline decoration-2" href="https://www.blick.ch/fr/suisse/romande/lausanne-rue-de-geneve-85-le-proprietaire-de-limmeuble-arrete-id21218203.html" target="_blank">comme à la rue de Genève 85</a>, ont montré des résultats, mais elles ont aussi mobilisé beaucoup de monde. Ce sont des effectifs qui n’ont pas pu être utilisés ailleurs.»
+</p>
+
+<p class="text-lg font-light mb-6">
+  Tout ceci s’inscrit dans une période de pression médiatique et sociale énorme sur la police. Ces dernières années, cinq hommes noirs, dont deux avaient déjà été condamnés pour infraction à la loi sur les stupéfiants par le passé, sont décédés dans le cadre d’interventions policières. En août dernier, la Municipalité de Lausanne a également rendu publique <a href="https://www.blick.ch/fr/suisse/romande/lausanne-policier-licencie-messages-whatsapp-racistes-reveles-id21489089.html" target="_blank" class="font-semibold underline decoration-2">l’affaire des groupes WhatsApp</a> où des agents s’échangeaient des messages à caractère raciste, sexiste, ou validiste.
+</p>
+
+<p class="text-lg font-light mb-6">
+    Au même moment, le quartier de Prélaz s’embrasait à la suite de la mort en scooter du jeune Marvin, poursuivi par des agents. Un mois plus tard, <a class="font-semibold underline decoration-2" href="https://www.blick.ch/fr/suisse/romande/lausanne-pro-israeliens-et-pro-palestiniens-ont-agite-le-centre-id21245460.html" target="_blank">c’était une manifestation pro-palestienne qui dérapait</a>, suscitant des heurts avec les forces de l’ordre.
+</p>
+
+<p class="text-lg font-light mb-16 md:mb-20">
+    Du point de vue de l’AFPL, l’année 2025 a donc représenté une succession ininterrompue de mises en accusation et d’événements sécuritaires extrêmes. L’association estime que les forces de l’ordre ont rempli leur mission malgré les difficultés rencontrées ces deux dernières années. Mais elle rappelle que les policiers ont besoin de soutien, de la population comme des autorités: «C’est difficile de marteler que la police est raciste et deux mois après, de l’envoyer H24 à la Riponne pour gérer une population précarisée en grande partie d’origine étrangère», résume le représentant de l’AFPL. Il précise que «cela n’enlève rien aux impératifs d’exemplarité que doivent assumer les forces de l’ordre.»
+</p>
+</div>
+
+<!-- ch5 vid -->
+<div class="-mx-4 md:flex flex-row relative overflow-hidden aspect-square md:aspect-video">
+    <!-- Video Wrapper -->
+    <div class="video-wrapper absolute inset-0 h-full">
+        <!-- Video Background -->
+        <!-- <video data-src="https://player.vimeo.com/progressive_redirect/playback/1061984856/rendition/1080p/file.mp4?loc=external&signature=3c63a4f4b81d18b98b97416bd66a9ae0f74938c844778ae6e89f0e57d93d44d6&user_id=196343104"
+            class="w-full h-full object-cover video-js"
+            autoplay muted loop playsinline
+            poster="img/this/webp/poster-boxe.webp">
+            <source type="video/mp4"/>
+        </video> -->
+        <!-- Placeholder (image de fond affichée avant le chargement de la vidéo) -->
+        <div class="video-placeholder absolute inset-0 w-full h-full bg-cover bg-center"
+            style="background-image: url('img/this/ch5b.jpg')">
+        </div>
+    </div>
+</div>
+
+<!-- ch5 txt -->
+<div class="container mt-8 max-w-2xl relative">
+    <div class="text-center -mt-20 bg-white text-2xl md:text-5xl font-extrabold md:-mx-6 px-6 py-4 md:py-8  mb-4 md:mb-6">
+        Et avec tout ça, on fait quoi?
+    </div>
+
+    <p class="lettrine text-lg font-light mb-6">
+        «Il faut avoir l’ouverture d’esprit de reconnaître que ce problème ne disparaîtra jamais complètement». Ce sont les mots du procureur général Eric Kaltenrieder, qui répondait en septembre <a class="font-semibold underline decoration-2" href="https://www.blick.ch/fr/suisse/romande/deal-de-rue-a-lausanne-que-repond-le-procureur-general-vaudois-id21254985.html" target="_blank">aux questions de Blick sur la gestion de la problématique de la drogue</a>.
+    </p>
+
+    <p class="text-lg font-light mb-6">
+        De l’aveu même du Ministère public, mettre tout le monde en prison est une illusion, car il y aura sans cesse de nouveaux consommateurs et donc un marché. Eric Kaltenrieder proposait donc de se concentrer sur les effets collatéraux: marginalisation des consommateurs, dégradation de l’espace public, sentiment d’insécurité.
+    </p>
+
+    <p class="text-lg font-light mb-6">
+        Directeur adjoint d’Addiction Suisse, Frank Zobel estime quant à lui que «seul un assemblage de multiples petits éléments permettra de reprendre le contrôle sur la situation».  
+    </p>
+
+    <!-- SIMPLE LARGE -->
+    <figure class="float-right pt-4 pb-6 -mx-0 lg:-mx-32 xl:-mx-64">
+        <div class="container">
+            <div class="w-full">
+                <img src="img/this/jeu.jpg" alt="Au mur, de l'humour et de la prévention sur fond acidulé">
+                <figcaption class="py-2 text-xs">
+                    L’association SYSTMD organise des animations de rue, comme des jeux, devant l’ECS de la Riponne.
+                </figcaption>
+            </div>
+        </div>
+    </figure>
+
+    <p class="text-lg font-light mb-12">
+       Lors de sa conférence de presse du 11 novembre, la Municipalité de Lausanne a livré certaines pistes, comme la possibilité à terme pour des consommateurs de passer la nuit à l’ECS, ce qui se fait notamment à Genève. Encore faut-il trouver un endroit du centre-ville où déplacer ce dernier, étant donné la gabegie ambiante. L’offre d'hébergement de transition pourrait également être étoffée, relève Frank Zobel. 
+    </p>
+
+    <blockquote class="w-4/5 mx-auto mb-12 border-t-2 border-b-2 py-4 border-black">
+        <span class="block font-semibold italic mb-4">Globalement, les villes alémaniques ont davantage d’expérience. Il faudrait s’en inspirer, notamment en matière de collaborations</span>
+        <span class="block font-normal text-base md:text-lg">- Frank Zobel, directeur adjoint d’Addiction Suisse</span>
+    </blockquote>
+
+    <div class="container max-w-2xl relative">
+
+        <p class="text-lg font-light mb-6 md:w-3/5">
+        Concernant la marginalisation des personnes dépendantes, <a class="font-semibold underline decoration-2" href="https://systmd.ch/" target="_blank">l’association SYSTMD</a> défend l’accompagnement par les «pairs», soit des personnes ayant vécu un problème de santé mentale ou d’addiction qui a bouleversé leur trajectoire de vie. Subventionnée en partie par la Ville de Lausanne à hauteur de 150’000 francs, elle ne prône «pas la charité, ni l'assistance, mais un suivi individualisé permettant aux consommateurs de retrouver une autonomie. «Les personnes réellement accompagnées dans leur réhabilitation vont créer moins de problèmes dans la rue ou les immeubles», assure Gaël Lehmann, fondateur de SYSTMD, qui est active dans les rues de Lausanne.
+        </p>
+
+        <!-- GAEL -->
+        <figure class="mx-auto lg:absolute top-1/2 lg:-translate-y-1/2 -right-40 xl:-right-60 mb-6">
+            <div class="card mx-auto">
+                <div class="front">
+                    <div class="card-bg absolute top-0 right-0 bottom-0 left-0 overflow-hidden">
+                        <video class="w-full h-full object-cover" autoplay muted loop playsinline>
+                            <source src="https://www.prod.storytelling.blick.ch/fr/__is_embed_somewhere/video/gael_systmd_350_x_500.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="gradient absolute top-0 right-0 bottom-0 left-0 z-10"></div>
+                    <div class="card-frame absolute top-3 right-3 bottom-3 left-3 border-4 border-white z-10"></div>
+                    <!--<div class="card-labels absolute z-10 top-7 w-full">
+                        <span class="card-label1 block text-3xl md:text-4xl leading-none text-white antialiased font-semibold mb-1">Fabio, 55 ans</span>
+                        <span class="card-label2 block text-lg md:text-xl leading-none text-white antialiased font-sans text-light">Consomme depuis 30 ans</span>
+                    </div>-->
+                    <div class="card-labels absolute z-10 bottom-28 w-full">
+                        
+                        <span class="italic font-semibold block text-xl md:text-2xl leading-none text-white antialiased font-sans px-4 mb-2">«Quand on est addict, on n’a pas besoin d’un éducateur»</span>
+                        <span class="card-label1 block text-lg leading-none text-white antialiased font-light">– Gaël</span>
+                    </div>
+                    <button class="absolute bottom-7 mx-auto rounded-full text-lg  bg-purple-200 px-6 py-3 z-10"><span class="block float-left mr-2">Son témoignage</span><img src="img/this/arrow.svg" alt="" class="mt-1.5"></button>
+                </div>
+                <div class="back bg-purple-200 p-8">
+                    <div class="card-slider relative w-full h-full overflow-visible">
+                        <div class="slides-container">
+                            <div class="slide active flex items-center justify-center">
+                                <p class="italic text-center text-base">
+                            Actif au sein de l’association SYSTMD, qu’il a fondée, Gaël Lehmann est un pair-aidant. Il a vécu des épisodes psychotiques qui ont entraîné des conséquences similaires à celles découlant de la consommation de drogues dures: addiction, grande précarité. Cette expérience lui permet d’accompagner aujourd’hui des personnes qui sont dans des situations comparables.
+                                </p>
+                            </div>
+                            <div class="slide flex items-center justify-center">
+                                <p class="italic text-center text-base">
+                            Selon lui, les métiers qui prennent en charge les personnes dépendantes actuellement, soit des équipes d’éducateurs et infirmiers, ne sont pas adaptés à cette problématique spécifique. Gaël Lehmann prône une généralisation du recours aux pair-aidants et aux ergothérapeutes en santé mentale, qui proposent un suivi individualisé tout en aidant les personnes à retrouver une autonomie dans leur vie. 
+
+                                </p>
+                            </div>
+
+                            <div class="slide flex items-center justify-center">
+                                <p class="italic text-center text-base">
+                                    «Dans le canton de Vaud, il manque un programme pointu et attractif de réhabilitation psycho-sociale. Les consommateurs en ont besoin comme s’ils revenaient d’un champ de bataille. Quand on est addict, on n’a pas besoin d’un éducateur. On est des adultes, on doit pouvoir se définir, prendre du recul sur sa situation.»
+                                </p>
+                            </div>
+
+                            <div class="slide flex items-center justify-center">
+                                <p class="italic text-center text-base">
+                            Gaël Lehmann l’assure: «La majorité des usagers sont mécontents de la prise en charge qu’on leur propose dans les soins. Or, l’entrée en soins ne peut pas être forcée, ce serait voué à l’échec. Même les services de curatelle ne sont pas formés à la gestion de cette population, qui est gravement malade.»
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <!-- Pagination -->
+                        <div class="pagination absolute -bottom-4 left-0 right-0 flex items-center justify-center gap-4">
+                            <button class="prev-btn rounded-full bg-black hover:bg-gray-600 p-3 transition-colors disabled:opacity-30 disabled:cursor-not-allowed">
+                                <img src="img/this/arrow2.svg" alt="Précédent" class="w-4 h-4 rotate-180">
+                            </button>
+                            <span class="page-indicator text-sm font-semibold">1/3</span>
+                            <button class="next-btn rounded-full bg-black hover:bg-gray-600 p-3 transition-colors disabled:opacity-30 disabled:cursor-not-allowed">
+                                <img src="img/this/arrow2.svg" alt="Suivant" class="w-4 h-4">
+                            </button>
+                        </div>
+                    </div>
+                    <button class="mx-auto card-close absolute -top-3 -right-3 rounded-full text-lg  text-yellow-200 bg-black hover:bg-gray-600 px-6 py-6"><img src="img/this/cross.svg" alt="" class="absolute w-4 h-4 top-1/2 left-1/2 -translate-x-1/2  -translate-y-1/2"></button>
+                </div>
+            </div>
+        </figure>
+
+        <p class="text-lg font-light mb-6 md:w-3/5">
+        Selon lui,«les gens ont besoin d’être inclus, de se sentir utiles». L’association propose ainsi des petits jobs aux personnes dépendantes, qui se chargent notamment de nettoyer les déchets sur l’espace public. «Parmi les consommateurs, il y a des peintres en bâtiment, des électriciens, des menuisiers, tous les corps de métier. Beaucoup ont même des diplômes supérieurs», explique José Rodriguez, actif au sein de l’association.
+        </p>
+        
+    </div>
+
+    <!-- SIMPLE -->
+    <figure class="pt-4 mx-0 pb-6">
+        <div class="container">
+            <div class="w-full">
+                <img src="img/this/webp/chaos_lsne_tunnel_consommateurs___dsc_9085_2.webp" alt="Au mur, de l'humour et de la prévention sur fond acidulé">
+                <figcaption class="py-2 text-xs">José, que nous avons rencontré au Tunnel, a attrapé une infection au bras après s’être injecté de la cocaïne. Il y a quelques années, il travaillait dans la métallurgie et a conçu une barrière qui jouxte le palais de Rumine.
+                </figcaption>
+            </div>
+        </div>
+    </figure>
+
+    <p class="text-lg font-light mb-6">
+        Outre l’acquisition d’un camion pour effectuer des débarras, l’association organise des animations de rue, comme du ping-pong, pour «créer un espace d’échange, d’humanité et de vie» devant l’ECS de la Riponne. SYSTMD fait aussi remonter du terrain certains faits lors de la cellule de coordination hebdomadaire de la Ville de Lausanne.
+    </p>
+
+    <p class="text-lg font-light mb-6">
+        D’autres pistes pourraient faire reculer la dégradation de l’espace public, dont la gestion est «historiquement compliquée» dans la capitale vaudoise, rappelle Frank Zobel. Toutes les personnes interrogées ont ainsi souligné le problème de la fermeture de nombreux WC, avec pour conséquence l’obligation, pour ceux qui sont sans logement, de faire leurs besoins à l’extérieur. «Personne n’a envie de faire caca dans la rue, relève une travailleuse du bas-seuil. C’est repousser les gens au-delà de l’indignité.» Sans compter les conséquences pour les habitants de Lausanne.
+    </p>
+
+    <!-- SIMPLE LARGE -->
+    <figure class="float-right pt-4 pb-6 -mx-0 lg:-mx-32 xl:-mx-64">
+        <div class="container">
+            <div class="w-full">
+                <img src="img/this/webp/chaos_lsne_toilette_dsc_1859_2.webp" alt="Au mur, de l'humour et de la prévention sur fond acidulé">
+                <figcaption class="py-2 text-xs">
+                    La quasi-totalité des consommateurs et des sans-abris que nous avons rencontrés se plaignent de la fermeture de nombreux WC publics, avec pour conséquence l’obligation pour eux de faire leurs besoins à l’extérieur.Cela provoque des nuisances pour les habitants de Lausanne.
+                </figcaption>
+            </div>
+        </div>
+    </figure>
+
+
+    <p class="text-lg font-light mb-6">
+        Outre la consommation de drogue, certaines toilettes auraient été squattées par des sans-abris qui y auraient même, dans un cas, installé une bibliothèque, raconte cette travailleuse.
+    </p>
+
+
+    <p class="text-lg font-light mb-6">
+        Contactée à ce sujet, la Ville confirme que certains WC sont fermés la nuit «en raison de mésusage et de vandalisme», mais que seuls cinq sur les 37 toilettes que compte Lausanne sont inaccessibles en journée, pour cause d’exposition au gel ou de travaux.
+    </p>
+
+    <p class="text-lg font-light mb-6">
+        La dégradation de l’espace public, ce sont aussi ces seringues usagées dont la présence est source de stress et d’inquiétude pour de nombreux habitants du centre, notamment les parents. 
+    </p>
+
+   
+
+    <p class="text-lg font-light mb-12">
+        L’AFPL assure qu’il y a eu «un grand nombre de dénonciations pour des consommations sur la voie publique depuis le mois d’octobre 2023». Avec peu d’effets. «La notion de peur fonctionne pour les consommateurs occasionnels, souligne le représentant de l’association. Les toxicomanes de la Riponne sont malades, ils vont de toute manière continuer.» Or, ajoute-t-il, «il y un gros effort sécuritaire pour diminuer la présence des vendeurs de drogue, mais la législation fait que le consommateur occasionnel, moins visible dans l’espace public, passe un peu entre les gouttes.»
+    </p>
+
+    <blockquote class="w-4/5 mx-auto mb-12 border-t-2 border-b-2 py-4 border-black">
+        <span class="block font-semibold italic mb-4">Il y un gros effort sécuritaire pour diminuer la présence des vendeurs de drogue,mais la législation fait que le consommateur occasionnel, moins visible dans l’espace public, passe un peu entre les gouttes</span>
+        <span class="block font-normal text-base md:text-lg">- Un représentant de l’Association des fonctionnaires de police</span>
+    </blockquote>
+
+    <p class="text-lg font-light mb-6">
+        Selon l’AFPL, les policiers de Lausanne ont aussi besoin de procédures simplifiées et de davantage de ressources matérielles pour faire leur travail. Mais pas seulement. Alors qu’on demande aux agents de porter sur leurs épaules la responsabilité «du bien vivre ensemble et de la sécurité dans l’espace public», l’association demande un renforcement des différentes formes d’accompagnement des policiers, comme le suivi psychologique. 
+    </p>
+
+    <!-- Encadré différentes recettes -->
+    <div class="encart color bg-purple-100 rounded-2xl md:pl-48 px-4 md:px-8 pt-8 md:pt-6 pb-6 mt-20 md:mt-0 mb-6 md:mb-10 relative">
+        <div class="absolute top-0 md:top-10 -translate-y-3/4 md:translate-y-0 left-1/2 -translate-x-1/2 md:translate-x-0 md:left-6 w-24 md:w-40">
+            <img class="w-full" src="img/this/webp/bulb-icon.webp" alt="">
+        </div>
+        <div>
+            <div class="encart-header mb-4">
+                <p class="text-xl font-semibold underline decoration-2">Différentes recettes pour faire face</p>
+            </div>
+            <div class="encart-body mb-4">
+                <p class="mb-4 font-semibold">Le 11 novembre, la ville de Lausanne a présenté quatre mesures pour rétablir la situation autour de l’ECS de la Riponne:</p>
+                <ul class="encart-hidden list-disc mb-4">
+                    <li class="mb-3">Une présence policière constante dans le secteur</li>
+                    <li class="mb-3">Une restriction de l’accès aux personnes résidant dans le canton de Vaud</li>
+                    <li class="mb-3">Un élargissement des horaires d’ouverture</li>
+                    <li class="mb-3">Le regroupement à terme des ECS de la Riponne et du Vallon et leur déplacement sur un site inconnu à ce jour</li>
+                </ul>
+                <p class="encart-hidden font-semibold mb-4">Les réactions? L’UDC demande la fermeture immédiate de l’ECS de la Riponne, le PLR, lui, approuve le renforcement policier mais voudrait que la ville soit encore plus sévère. Les Verts quant à eux, craignent un déplacement du problème dans d’autres quartiers, Enfin, les Verts’libéraux prônent la réinsertion par le travail.</p>
+            </div>
+            <span class="btn-encart font-semibold underline decoration-2 cursor-pointer">Lire plus</span>
+        
+        </div>
+    </div>
+
+    <p class="text-lg font-light mb-6">
+        Côté exemples à suivre, Frank Zobel propose de se tourner vers l’outre-Sarine. Il souligne que l’ouverture des espaces de consommation est toute récente à Lausanne (2018), contrairement à d’autres villes, comme Genève. «A Berne, il y a un local depuis 1986. Et Zurich, qui met beaucoup d’argent dans sa politique de gestion de la drogue depuis le Platzspitz, fait aussi des allers-retours dans ses décisions. (La capitale économique a notamment ouvert en octobre <a class="font-semibold underline decoration-2" target="_blank" href="https://www.blick.ch/fr/suisse/drogue-accros-au-crack-ces-toxicomanes-suisses-vivent-un-enfer-id21427423.html">un nouveau centre d’accueil pour les personnes dépendantes au crack</a>, ndlr). Mais globalement, les villes alémaniques ont davantage d’expérience. Il faudrait s’en inspirer, notamment en matière de collaborations."
+    </p>
+
+    <p class="text-lg font-light mb-6">
+        Le temps des Fêtes au moins, la place de la Riponne a repris un visage bonhomme, avec ses ouvriers en combinaison orange qui s’activent pour conjurer l’échec urbanistique de ce quartier maudit. Mais la bataille est encore loin d’être gagnée. Quant à la guerre, elle ne le sera sans doute jamais. 
+    </p>
+
+    <p class="text-lg font-light">
+        *Prénom d’emprunt
+    </p>
+
+<div class="spacer h-12 md:h-16"></div>
+</div>
+
+
+
+
+
+
+
+<!-- END OF CONTENT -->
+</div>
+
+
+
+<!-- CREDITS -->
+<div class="container max-w-screen-2xl px-4 relative bg-white">
+
+
+    <div class="container max-w-2xl pt-12">
+
+
+
+
+        {{ block("credits") }}
+
+        <div class="spacer h-16 md:h-36"></div>
+    </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="container max-w-screen-2xl relative bg-slate-200">
+    {{ block("footer_logo") }}
+
+    <div class="bg-gray-200 px-4">
+        {{ block("footer_menu") }}
+    </div>
+</footer>
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.min.js"></script>
+<script src="//cdnjs.cloudflare.com/ajax/libs/ScrollMagic/2.0.7/ScrollMagic.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/waypoints/2.0.3/waypoints.min.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/StephanWagner/jBox@v1.3.3/dist/jBox.all.min.js"></script>
+<script src="js/counter-up.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/ScrollMagic/2.0.7/plugins/animation.gsap.min.js"></script>
+<script src="//cdnjs.cloudflare.com/ajax/libs/ScrollMagic/2.0.7/plugins/debug.addIndicators.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/apexcharts"></script>
+<script src="js/vendor/modernizr-3.11.2.min.js"></script>
+<script src="js/header.js"></script>
+<!-- <script src="js/charts.js"></script> -->
+<script src="js/main.js"></script>
+
+</div>
+</body>
+</html>
